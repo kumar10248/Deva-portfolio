@@ -9,11 +9,7 @@ import { Footer } from "@/components/Footer";
 import { createContext, useEffect, useContext, useState } from "react";
 import { Analytics } from "@vercel/analytics/react"
 
-// Create theme context
-export const ThemeContext = createContext({
-  theme: 'light',
-  toggleTheme: () => {}
-});
+import { ThemeContext } from "@/context/ThemeContext";
 
 // Load font outside component to prevent reinitialization
 const inter = Inter({

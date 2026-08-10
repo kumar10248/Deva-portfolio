@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { useContext } from "react";
-import { ThemeContext } from "@/app/layout";
+import { ThemeContext } from "@/context/ThemeContext";
 
 export const Logo = ({ size = "lg" }: { size?: "sm" | "md" | "lg" | "xl" }) => {
   const { theme } = useContext(ThemeContext);

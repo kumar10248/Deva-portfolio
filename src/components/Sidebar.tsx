@@ -13,7 +13,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { RiMenu4Line, RiCloseLine } from "react-icons/ri";
 import { isMobile } from "@/lib/utils";
 import profileimage from "../../public/about_profile.png";
-import { ThemeContext } from "@/app/layout";
+import { ThemeContext } from "@/context/ThemeContext";
 
 export const Sidebar = () => {
   const [open, setOpen] = useState(!isMobile());

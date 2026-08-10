@@ -1,7 +1,7 @@
 // components/Footer.tsx
 "use client";
 import { useContext } from "react";
-import { ThemeContext } from "@/app/layout"; // Adjust path as needed
+import { ThemeContext } from "@/context/ThemeContext";
 import Link from "next/link";
 
 export const Footer = () => {
