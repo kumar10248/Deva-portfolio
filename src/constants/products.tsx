@@ -167,26 +167,7 @@ export const products = [
       </div>
     ),
   },
-  {
-    href: "https://plotbot-api.vercel.app",
-    title: "Plotbot",
-    description:
-      "An AI-driven scriptwriting assistant that generates movie scripts, plot ideas, and character dialogues effortlessly.",
-    thumbnail: plotbot,
-    images: [plotbot, plotbot],
-    stack: ["React.js", "Javascript","GEMINI API"],
-    slug: "plotbot",
-    content: (
-      <div>
-        <p>
-        Plotbot is an AI-powered tool that generates movie scripts, plot ideas, and character dialogues using natural language processing (NLP) and machine learning. It assists writers by providing structured scene suggestions, helping them brainstorm ideas and develop engaging storylines.{" "}
-        </p>
-        <p>
-        With genre customization and character development assistance, Plotbot caters to filmmakers, screenwriters, and content creators. It accelerates scriptwriting by offering detailed backstories, motivations, and dialogues, making it an invaluable tool for creative professionals looking to bring their stories to life.
-        </p>{" "}
-      </div>
-    ),
-  },
+  
   {
     href: "https://frontendmeal.vercel.app",
     title: "Cuisine",
