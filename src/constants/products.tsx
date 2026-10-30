@@ -21,8 +21,29 @@ import collabboard from "public/images/collabboard.png"
 import linux from "public/images/self_healing.png"
 import taskforge1 from "public/images/task-forge-1.png"
 import taskforge2 from "public/images/task-forge-2.png"
+import propfirmspromo from "public/images/propfirmspromo.png"
 
 export const products = [
+  {
+    href: "https://propfirmspromo.com",
+    title: "PropFirmsPromo",
+    description:
+      "A premier platform for proprietary traders to discover, compare, and save on evaluation challenges with verified deals, coupon codes, and firm comparisons.",
+    thumbnail: propfirmspromo,
+    images: [propfirmspromo, propfirmspromo],
+    stack: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Clerk Auth"],
+    slug: "propfirmspromo",
+    content: (
+      <div>
+        <p>
+          PropFirmsPromo is a comprehensive platform designed for proprietary (prop) traders looking to find, compare, and save on evaluation challenges across top proprietary trading firms worldwide. By delivering hand-tested, verified promo codes and discount offers, the platform helps traders access funded accounts with reduced entry costs, challenge resets, and exclusive deals.
+        </p>
+        <p>
+          The platform features a side-by-side comparison matrix covering key evaluation metrics such as account sizes (from $5K up to $4M+), challenge pricing, profit split structures, payout speeds, and drawdown parameters. Built with Next.js App Router, React, TypeScript, Tailwind CSS, and Clerk Authentication, PropFirmsPromo provides an intuitive, high-performance user experience with verified firm vetting, referral incentives, and educational resources tailored for modern traders.
+        </p>{" "}
+      </div>
+    ),
+  },
 
   {
     href: "https://whiteboard-app-swart-seven.vercel.app",

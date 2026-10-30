@@ -13,6 +13,11 @@ const CONTACT_INFO = {
 
 const PROJECTS = [
   {
+    name: "PropFirmsPromo - Prop Firm Deals & Comparison Platform",
+    url: "https://propfirmspromo.com",
+    description: "Engineered a high-performance platform for proprietary traders to discover, compare, and save on evaluation challenges with verified discount codes, side-by-side firm comparisons, and payout tracking. Integrated Clerk authentication, responsive modern UI, and fast discovery tools."
+  },
+  {
     name: "Trunkller - AI UI Component Generator",
     url: "https://trunkller.com",
     description: "Developed AI-powered platform generating customizable React UI components. Scaled application to support 1,500+ active users and process 50,000+ records monthly. Integrated Razorpay payment system for premium feature monetization. Implemented comprehensive user authentication and authorization systems."
