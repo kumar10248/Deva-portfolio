@@ -270,7 +270,7 @@ export const products = [
     ),
   },
   {
-    href: "https://kata-sweet-kumar-devashishs-projects.vercel.app/login",
+    href: "https://kata-sweet-git-main-kumar-devashishs-projects.vercel.app/login",
     title: "Sweet Shop",
     description:
       "A comprehensive sweet shop inventory management system with real-time stock tracking, pricing management, and purchase operations.",
