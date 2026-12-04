@@ -68,7 +68,7 @@ export const products = [
   },
 
   {
-    href: "https://ai-code-reviewer-nu-henna.vercel.app",
+    href: "https://reviewai.kumardevashish.in",
     title: "ReviewAI",
     description:
       "A GitHub-style code review platform with real-time AI-powered reviews, inline comments, severity ratings, and fix suggestions.",
@@ -169,7 +169,7 @@ export const products = [
     ),
   },
   {
-    href: "https://cucse.vercel.app",
+    href: "https://cse.kumardevashish.in",
     title: "Attendance System",
     description:
       " A digital attendance tracking solution for educational institutions and workplaces with real-time record management.",
