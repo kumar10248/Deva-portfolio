@@ -46,7 +46,7 @@ export const products = [
   },
 
   {
-    href: "https://whiteboard-app-swart-seven.vercel.app",
+    href: "https://collabboard.kumardevashish.in",
     title: "CollabBoard",
     description:
       "A real-time collaborative whiteboard application for brainstorming, diagramming, and visual collaboration.",
@@ -88,7 +88,7 @@ export const products = [
     ),
   },
   {
-    href:"https://team-task-manager-ten-theta.vercel.app",
+    href:"https://coperativework.kumardevashish.in",
     title: "Team Task Manager",
     description:
       "A collaborative task management application for teams to organize, track, and manage projects with real-time updates and notifications.",
@@ -129,7 +129,7 @@ export const products = [
     ),
   },
   {
-    href: "https://cloakshare.vercel.app",
+    href: "https://cloakshare.kumardevashish.in",
     title: "cloakshare",
     description:
       "A secure and temporary clipboard for anonymous text and file sharing with auto-deletion.",
@@ -270,7 +270,7 @@ export const products = [
     ),
   },
   {
-    href: "https://kata-sweet-git-main-kumar-devashishs-projects.vercel.app/login",
+    href: "https://kata-sweet.kumardevashish.in",
     title: "Sweet Shop",
     description:
       "A comprehensive sweet shop inventory management system with real-time stock tracking, pricing management, and purchase operations.",
