@@ -3,7 +3,7 @@
 
 import { Sidebar } from "@/components/Sidebar";
 import "./globals.css";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { twMerge } from "tailwind-merge";
 import { Footer } from "@/components/Footer";
 import { createContext, useEffect, useContext, useState } from "react";
@@ -11,12 +11,12 @@ import { Analytics } from "@vercel/analytics/react"
 
 import { ThemeContext } from "@/context/ThemeContext";
 
-// Load font outside component to prevent reinitialization
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-  display: 'swap',
-  variable: '--font-inter',
+// Load local variable font outside component to avoid Google Fonts network fetches during build
+const inter = localFont({
+  src: "../../fonts/Inter-Variable.woff2",
+  weight: "100 900",
+  display: "swap",
+  variable: "--font-inter",
 });
 
 // Theme toggle component
