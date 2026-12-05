@@ -88,7 +88,7 @@ export const products = [
   },
   {
     href:"https://karyoflow.kumardevashish.in",
-    title: "Team Task Manager",
+    title: "KaryoFlow",
     description:
       "A collaborative task management application for teams to organize, track, and manage projects with real-time updates and notifications.",
     thumbnail: karyoflow,
