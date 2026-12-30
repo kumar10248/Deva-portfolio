@@ -7,6 +7,14 @@ const nextConfig = {
   images: {
     domains: ["images.unsplash.com", "res.cloudinary.com"],
   },
+  // Projects that were removed from the site. Their old links still lead somewhere useful.
+  async redirects() {
+    return ["propfirmspromo", "trunkller"].map((slug) => ({
+      source: `/projects/${slug}`,
+      destination: "/projects",
+      permanent: false,
+    }));
+  },
   experimental: {
     mdxRs: true,
   },

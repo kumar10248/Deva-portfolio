@@ -22,7 +22,7 @@ export default function ProjectsPage() {
         intro="Case studies for the work I’d point to first, followed by smaller builds."
       />
       <Section id="case-studies" title="Case studies" stacked>
-        <ProjectGrid products={featuredProducts} />
+        <ProjectGrid products={featuredProducts} columns={2} />
       </Section>
       <Section id="personal" title="Other personal projects" stacked>
         <ProjectGrid products={personal} />

@@ -10,10 +10,10 @@ export const PageHeader = ({
   intro?: string;
   children?: React.ReactNode;
 }) => (
-  <Container className="pb-6 pt-16 sm:pb-10 sm:pt-24">
-    <h1 className="text-4xl font-semibold tracking-[-0.03em] sm:text-6xl">{title}</h1>
+  <Container className="pb-4 pt-12 sm:pb-6 sm:pt-16">
+    <h1 className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">{title}</h1>
     {intro && (
-      <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">{intro}</p>
+      <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">{intro}</p>
     )}
     {children}
   </Container>

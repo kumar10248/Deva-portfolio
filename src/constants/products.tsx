@@ -5,15 +5,15 @@ import cloakshare2 from "public/images/cloakshare-2.png";
 import collabboard from "public/images/collabboard.png";
 import jsApp from "public/images/js.png";
 import karyoflow from "public/images/karyoflow.png";
+import karyoflowRequests from "public/images/karyoflow-client-requests.png";
+import karyoflowTask from "public/images/karyoflow-task.png";
 import kataSweet from "public/images/kata-sweet.png";
 import sweet1 from "public/images/kata-sweet-1.png";
 import sweet2 from "public/images/kata-sweet-2.png";
 import cuisineExplorer from "public/images/mealpic.png";
-import propfirmspromo from "public/images/propfirmspromo.png";
 import question from "public/images/ques.png";
 import reviewai from "public/images/reviewai.png";
 import selfHealing from "public/images/self_healing.png";
-import trunkller from "public/images/trunkller.png";
 
 import type { Product } from "@/types/products";
 import * as caseStudies from "./caseStudies";
@@ -36,44 +36,28 @@ export const products: Product[] = [
         src: karyoflow,
         alt: "Karyoflow home page with a preview of the task dashboard",
       },
+      {
+        src: karyoflowRequests,
+        alt: "Client Requests tab in Karyoflow, where a request can be accepted and turned into a task",
+        caption: "Client requests, shown with test data",
+      },
+      {
+        src: karyoflowTask,
+        alt: "Karyoflow task page with details, attachments, client approval and time tracking",
+        caption: "A task page, shown with test data",
+      },
     ],
     stack: ["React", "Node.js", "Express.js", "MongoDB", "Socket.IO", "Docker", "Coolify"],
     featured: true,
     highlights: [
       "Task changes, assignments and notifications delivered over Socket.IO",
       "Kanban and calendar views with search, comments and attachments",
-      "Runs in Docker on a VPS, deployed through self-hosted Coolify",
+      "Tested in GitHub Actions and deployed in Docker on a VPS through self-hosted Coolify",
     ],
     overview: [
       "Karyoflow is a workspace for teams to plan and track their work. It combines projects, tasks, meetings and attendance, and updates in real time as people make changes.",
     ],
     caseStudy: caseStudies.karyoflow,
-  },
-  {
-    slug: "propfirmspromo",
-    title: "PropFirmsPromo",
-    description:
-      "A comparison platform where proprietary traders can evaluate firms, terms and current discount offers.",
-    kind: "Client work",
-    href: "https://propfirmspromo.com",
-    thumbnail: propfirmspromo,
-    images: [
-      {
-        src: propfirmspromo,
-        alt: "PropFirmsPromo home page with firm search and a list of current offers",
-      },
-    ],
-    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk"],
-    featured: true,
-    highlights: [
-      "Side-by-side comparison of price, profit split, payouts and drawdown",
-      "Search by firm, account size or price",
-      "Sign-in and accounts through Clerk",
-    ],
-    overview: [
-      "PropFirmsPromo helps proprietary traders compare evaluation challenges and find current discount codes across trading firms.",
-    ],
-    caseStudy: caseStudies.propfirmspromo,
   },
   {
     slug: "reviewai",
@@ -176,21 +160,6 @@ export const products: Product[] = [
       "CloakShare is a temporary clipboard for moving text or files between devices. Saving something returns a short code, and entering that code elsewhere retrieves it.",
       "Content is deleted automatically after it expires, and no account is needed. File storage uses the Google Drive API, and the application is containerised with Docker.",
       "I co-authored a related paper on temporary content sharing, “FlashShare: Delivery of Secure and Storage-Free Web Content”, published in the proceedings of IEEE ICCCA 2025.",
-    ],
-  },
-  {
-    slug: "trunkller",
-    title: "Trunkller",
-    description: "An AI-assisted generator for customisable website UI components.",
-    kind: "Personal project",
-    href: "https://trunkller.com",
-    offline: true,
-    thumbnail: trunkller,
-    images: [{ src: trunkller, alt: "Trunkller home page introducing its UI component generator" }],
-    stack: ["React", "TypeScript", "Tailwind CSS", "Razorpay"],
-    overview: [
-      "Trunkller generates React UI components that can then be adjusted through settings or further prompts.",
-      "It includes user accounts with authentication and authorisation, and a Razorpay integration for paid features.",
     ],
   },
   {

@@ -2,7 +2,6 @@ import { StaticImageData } from "next/image";
 
 export type ProductKind =
   | "Product"
-  | "Client work"
   | "Personal project"
   | "Learning project";
 
@@ -34,11 +33,9 @@ export type Product = {
   kind?: ProductKind;
   period?: string;
   thumbnail: StaticImageData;
-  images: { src: StaticImageData; alt: string }[];
+  images: { src: StaticImageData; alt: string; caption?: string }[];
   /** Live site. */
   href?: string;
-  /** Set while the live site cannot be reached; the link is replaced by a note. */
-  offline?: boolean;
   source?: string;
   /** Published research paper about the project. */
   paper?: string;

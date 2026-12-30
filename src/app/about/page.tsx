@@ -10,7 +10,7 @@ import portrait from "public/about_profile.png";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "Kumar Devashish is a software engineer in Bengaluru focused on backend engineering, real-time systems and the infrastructure behind them.",
+    "Kumar Devashish is a software engineer in Bengaluru focused on backend engineering, DevOps and real-time systems.",
   path: "/about",
 });
 
@@ -22,18 +22,18 @@ export default function AboutPage() {
         intro="I’m a software engineer in Bengaluru. I like owning a product from its data model to the server it runs on."
       />
       <Container className="pb-8">
-        <div className="grid gap-10 border-t border-foreground pt-10 lg:grid-cols-12">
+        <div className="grid gap-10 border-t border-foreground pt-8 lg:grid-cols-12">
           <Image
             src={portrait}
             alt="Portrait of Kumar Devashish"
             priority
             sizes="(min-width: 1024px) 350px, 240px"
-            className="h-auto w-60 self-start rounded-lg border border-border lg:col-span-4 lg:w-full"
+            className="h-auto w-60 self-start rounded-lg border border-border grayscale lg:col-span-4 lg:w-full"
           />
           <div className="max-w-2xl space-y-6 text-lg leading-relaxed lg:col-span-8">
             <p>
-              Most of my work is on the backend: APIs, data models, and real-time features where
-              several people see the same change at the same moment. I build the interfaces for my
+              I work across backend engineering and DevOps: APIs, data models and real-time features,
+              then the deployments, servers and monitoring behind them. I build the interfaces for my
               products too, usually with React and Next.js.
             </p>
             <p>

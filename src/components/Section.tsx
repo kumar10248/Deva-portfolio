@@ -19,7 +19,7 @@ export const Section = ({
   stacked?: boolean;
   children: React.ReactNode;
 }) => (
-  <section aria-labelledby={id} className="py-14 sm:py-20">
+  <section aria-labelledby={id} className="py-9 sm:py-12">
     <Container>
       <div
         className={
@@ -39,7 +39,7 @@ export const Section = ({
             </Link>
           )}
         </div>
-        <div className={stacked ? "mt-10" : "mt-8 lg:col-span-8 lg:mt-1"}>{children}</div>
+        <div className={stacked ? "mt-7" : "mt-8 lg:col-span-8 lg:mt-1"}>{children}</div>
       </div>
     </Container>
   </section>

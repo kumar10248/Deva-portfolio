@@ -39,7 +39,7 @@ export const karyoflow: CaseStudy = {
     },
     {
       title: "Deployment",
-      body: "Services are containerised with Docker. Coolify handles builds and releases on a VPS that I manage.",
+      body: "Services are containerised with Docker. Coolify handles builds and releases on a VPS that I manage. GitHub Actions runs the server tests, client lint, type-check, unit tests and build on pull requests and on the main branch.",
     },
   ],
   decisions: [
@@ -55,37 +55,6 @@ export const karyoflow: CaseStudy = {
     },
   ],
   results: ["Publicly launched on December 12, 2026."],
-};
-
-export const propfirmspromo: CaseStudy = {
-  problem: [
-    "Proprietary trading firms sell evaluation challenges with different account sizes, fees, profit splits, payout speeds and drawdown rules. Comparing them means opening many sites, and discount codes found elsewhere often go stale.",
-    "PropFirmsPromo puts firms, their terms and current offers in one place, so a trader can compare before paying for a challenge.",
-  ],
-  role: [
-    "I worked on the platform's comparison and discovery features, its responsive interface, and the Clerk authentication integration.",
-  ],
-  implementation: [
-    {
-      title: "Firm comparison",
-      body: "A side-by-side view lines up account size, challenge price, profit split, payout speed and drawdown limits for each firm.",
-    },
-    {
-      title: "Offers and discovery",
-      body: "Visitors can search by firm, account size or price, and browse by category such as forex, crypto, futures or most affordable. Offers show the discount and its code together.",
-    },
-    {
-      title: "Application structure",
-      body: "The site is built with the Next.js App Router, React, TypeScript and Tailwind CSS. Clerk provides sign-in and account management.",
-    },
-  ],
-  decisions: [
-    {
-      choice: "Clerk for authentication",
-      tradeoff:
-        "Sign-in and session handling come from a dedicated service rather than custom code. The cost is a dependency on an external provider.",
-    },
-  ],
 };
 
 export const reviewai: CaseStudy = {

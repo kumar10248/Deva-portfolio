@@ -15,16 +15,21 @@ const inter = localFont({
   variable: "--font-inter",
 });
 
+// Vercel sets VERCEL_ENV. Preview deployments must stay out of search results.
+const indexable = !process.env.VERCEL_ENV || process.env.VERCEL_ENV === "production";
+
 export const metadata: Metadata = {
   ...pageMetadata({ description: profile.metaDescription, path: "/" }),
   metadataBase: new URL(siteUrl),
   authors: [{ name: profile.name, url: siteUrl }],
   creator: profile.name,
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-  },
+  robots: indexable
+    ? {
+        index: true,
+        follow: true,
+        googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+      }
+    : { index: false, follow: false },
   viewport: { width: "device-width", initialScale: 1 },
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#fafaf9" },

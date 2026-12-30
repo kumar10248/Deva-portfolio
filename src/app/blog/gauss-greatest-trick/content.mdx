@@ -50,30 +50,30 @@ He noticed that if he was to split the numbers into two groups (1 to 50 and 51 t
   <div className="space-y-2 bg-gradient-to-r from-green-50 to-emerald-50 dark:from-green-950/30 dark:to-emerald-950/30 p-6 rounded-lg">
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">1 + 100</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">2 + 99</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">3 + 98</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-center text-2xl text-gray-500 dark:text-gray-400">
       ⋮
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">48 + 53</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">49 + 52</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">50 + 51</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
   </div>
 </div>
@@ -91,7 +91,7 @@ He realized that each pair adds up to **101**, and there are exactly **50 pairs*
       50 × 101 = 5050
     </div>
     <div className="text-lg text-gray-600 dark:text-gray-400">
-      50 pairs × 101 per pair = <span className="text-orange-600 dark:text-orange-400 font-bold">5050</span>
+      50 pairs × 101 per pair = <span className="text-orange-700 dark:text-orange-400 font-bold">5050</span>
     </div>
   </div>
 </div>
@@ -150,7 +150,7 @@ Let's verify with some examples:
 
 <div className="grid md:grid-cols-2 gap-6 my-8">
   <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 border-2 border-blue-300 dark:border-blue-700">
-    <h4 className="text-lg font-bold text-blue-900 dark:text-blue-300 mb-3">Example 1: Sum of 1 to 100</h4>
+    <h3 className="text-lg font-bold text-blue-900 dark:text-blue-300 mb-3">Example 1: Sum of 1 to 100</h3>
     <CodeWindow title="Calculation">
 ```
 S = n(n + 1) / 2
@@ -163,7 +163,7 @@ S = 5050 ✓
   </div>
   
   <div className="bg-green-50 dark:bg-green-900/20 rounded-lg p-6 border-2 border-green-300 dark:border-green-700">
-    <h4 className="text-lg font-bold text-green-900 dark:text-green-300 mb-3">Example 2: Sum of 1 to 10</h4>
+    <h3 className="text-lg font-bold text-green-900 dark:text-green-300 mb-3">Example 2: Sum of 1 to 10</h3>
     <CodeWindow title="Calculation">
 ```
 S = n(n + 1) / 2
@@ -177,7 +177,7 @@ S = 55 ✓
 </div>
 
 <div className="bg-purple-50 dark:bg-purple-900/20 rounded-lg p-6 border-2 border-purple-300 dark:border-purple-700 my-8">
-  <h4 className="text-lg font-bold text-purple-900 dark:text-purple-300 mb-3">Example 3: Sum of 1 to 1000</h4>
+  <h3 className="text-lg font-bold text-purple-900 dark:text-purple-300 mb-3">Example 3: Sum of 1 to 1000</h3>
   <CodeWindow title="Calculation">
 ```
 S = n(n + 1) / 2
@@ -198,7 +198,7 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">💡</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Pattern Recognition</h4>
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Pattern Recognition</h3>
         <div className="text-gray-700 dark:text-gray-300">
           Instead of brute force computation, Gauss recognized a hidden pattern that simplified the problem dramatically.
         </div>
@@ -210,7 +210,7 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">⚡</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Efficiency</h4>
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Efficiency</h3>
         <div className="text-gray-700 dark:text-gray-300">
           What would take 100 addition operations now takes just 2 multiplications and 1 division.
         </div>
@@ -222,7 +222,7 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">🎓</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Timeless Lesson</h4>
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Timeless Lesson</h3>
         <div className="text-gray-700 dark:text-gray-300">
           This teaches us to look for elegant solutions rather than accepting tedious approaches.
         </div>
@@ -234,7 +234,7 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">🔬</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Foundation for Higher Math</h4>
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Foundation for Higher Math</h3>
         <div className="text-gray-700 dark:text-gray-300">
           This principle forms the basis for arithmetic sequences, series, and more advanced mathematical concepts.
         </div>

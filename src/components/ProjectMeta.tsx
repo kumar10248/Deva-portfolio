@@ -5,7 +5,7 @@ export const ProjectMeta = ({ product }: { product: Product }) => {
 
   return (
     <p className="flex flex-wrap gap-x-5 text-sm text-muted">
-      {product.kind && <span>{product.kind}</span>}
+      {product.kind && <span className="font-medium text-accent">{product.kind}</span>}
       {product.period && <span>{product.period}</span>}
     </p>
   );

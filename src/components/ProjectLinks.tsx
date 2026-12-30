@@ -17,15 +17,12 @@ export const ProjectLinks = ({
         </Link>
       </li>
     )}
-    {product.href && !product.offline && (
+    {product.href && (
       <li>
         <a href={product.href} className="text-link">
           Live site<span className="sr-only"> for {product.title}</span>
         </a>
       </li>
-    )}
-    {product.offline && (
-      <li className="font-normal text-muted">Live site currently unavailable</li>
     )}
     {product.source && (
       <li>

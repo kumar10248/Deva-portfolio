@@ -46,7 +46,7 @@ Let's dive into what makes Docker an essential tool for modern development and D
   <div className="bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20 p-5 rounded-lg border border-purple-200 dark:border-purple-800">
     <div className="flex items-center gap-2 mb-2">
       <span className="text-2xl">💻</span>
-      <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Application Code</h4>
+      <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Application Code</h3>
     </div>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Your actual program and source files</p>
   </div>
@@ -54,7 +54,7 @@ Let's dive into what makes Docker an essential tool for modern development and D
   <div className="bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20 p-5 rounded-lg border border-blue-200 dark:border-blue-800">
     <div className="flex items-center gap-2 mb-2">
       <span className="text-2xl">⚙️</span>
-      <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Runtime Environment</h4>
+      <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Runtime Environment</h3>
     </div>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Node.js, Python, Java, etc.</p>
   </div>
@@ -62,7 +62,7 @@ Let's dive into what makes Docker an essential tool for modern development and D
   <div className="bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20 p-5 rounded-lg border border-green-200 dark:border-green-800">
     <div className="flex items-center gap-2 mb-2">
       <span className="text-2xl">📚</span>
-      <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">System Libraries</h4>
+      <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">System Libraries</h3>
     </div>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Required dependencies and packages</p>
   </div>
@@ -70,7 +70,7 @@ Let's dive into what makes Docker an essential tool for modern development and D
   <div className="bg-gradient-to-br from-orange-50 to-red-50 dark:from-orange-900/20 dark:to-red-900/20 p-5 rounded-lg border border-orange-200 dark:border-orange-800">
     <div className="flex items-center gap-2 mb-2">
       <span className="text-2xl">🔧</span>
-      <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Configuration & Tools</h4>
+      <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Configuration & Tools</h3>
     </div>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Settings, env vars, and utilities</p>
   </div>
@@ -102,7 +102,7 @@ A **container** is a lightweight, standalone, executable package that includes e
         <span className="text-2xl">⚡</span>
       </div>
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Lightweight</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Lightweight</h3>
         <p className="text-gray-600 dark:text-gray-400 text-sm m-0">Containers share the host OS kernel, making them much smaller than virtual machines (MBs vs GBs).</p>
       </div>
     </div>
@@ -112,7 +112,7 @@ A **container** is a lightweight, standalone, executable package that includes e
         <span className="text-2xl">🚀</span>
       </div>
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Portable</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Portable</h3>
         <p className="text-gray-600 dark:text-gray-400 text-sm m-0">Build once, run anywhere. The same container works on any system that has Docker installed.</p>
       </div>
     </div>
@@ -122,7 +122,7 @@ A **container** is a lightweight, standalone, executable package that includes e
         <span className="text-2xl">⏱️</span>
       </div>
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Fast Startup</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Fast Startup</h3>
         <p className="text-gray-600 dark:text-gray-400 text-sm m-0">Containers start almost instantly (milliseconds), unlike VMs that can take minutes to boot.</p>
       </div>
     </div>
@@ -132,7 +132,7 @@ A **container** is a lightweight, standalone, executable package that includes e
         <span className="text-2xl">🔒</span>
       </div>
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Isolated</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Isolated</h3>
         <p className="text-gray-600 dark:text-gray-400 text-sm m-0">Each container runs in its own isolated environment, preventing conflicts between applications.</p>
       </div>
     </div>
@@ -142,7 +142,7 @@ A **container** is a lightweight, standalone, executable package that includes e
         <span className="text-2xl">📈</span>
       </div>
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Efficient</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Efficient</h3>
         <p className="text-gray-600 dark:text-gray-400 text-sm m-0">A single machine can easily run dozens or even hundreds of containers simultaneously.</p>
       </div>
     </div>
@@ -163,12 +163,12 @@ A **Docker image** is a read-only template that contains the instructions for cr
     <p className="mb-3 text-gray-700 dark:text-gray-300">If you're familiar with object-oriented programming:</p>
     <div className="space-y-2">
       <div className="flex items-center gap-3">
-        <span className="bg-blue-500 text-white px-3 py-1 rounded-md text-sm font-mono">Class</span>
+        <span className="bg-blue-700 text-white px-3 py-1 rounded-md text-sm font-mono">Class</span>
         <span className="text-gray-600 dark:text-gray-400">→</span>
         <span className="text-gray-700 dark:text-gray-300 font-medium">Docker Image (the blueprint)</span>
       </div>
       <div className="flex items-center gap-3">
-        <span className="bg-green-500 text-white px-3 py-1 rounded-md text-sm font-mono">Object</span>
+        <span className="bg-green-700 text-white px-3 py-1 rounded-md text-sm font-mono">Object</span>
         <span className="text-gray-600 dark:text-gray-400">→</span>
         <span className="text-gray-700 dark:text-gray-300 font-medium">Container (an instance)</span>
       </div>
@@ -215,7 +215,7 @@ docker run nginx:latest
 
 <div className="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-500 p-4 my-4 rounded-r-lg">
   <div className="text-sm m-0">
-    <strong>In this example:</strong> <code className="text-pink-600 dark:text-pink-400">nginx:latest</code> is the <strong>image</strong> (the template). When you run it, Docker creates a <strong>container</strong> (a running instance).
+    <strong>In this example:</strong> <code className="text-pink-700 dark:text-pink-400">nginx:latest</code> is the <strong>image</strong> (the template). When you run it, Docker creates a <strong>container</strong> (a running instance).
   </div>
 </div>
 
@@ -229,22 +229,22 @@ Docker leverages several powerful Linux kernel features to create isolated envir
 
 <div className="grid md:grid-cols-2 gap-6 my-8">
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
-    <h4 className="text-lg font-bold text-blue-600 dark:text-blue-400 mb-3">🏷️ Namespaces</h4>
+    <h3 className="text-lg font-bold text-blue-600 dark:text-blue-400 mb-3">🏷️ Namespaces</h3>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Provide isolation for processes, networks, file systems, and users. Each container gets its own namespace.</p>
   </div>
   
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
-    <h4 className="text-lg font-bold text-green-600 dark:text-green-400 mb-3">📊 Control Groups</h4>
+    <h3 className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">📊 Control Groups</h3>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Limit and monitor resource usage (CPU, memory, disk I/O) for each container.</p>
   </div>
   
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
-    <h4 className="text-lg font-bold text-purple-600 dark:text-purple-400 mb-3">📚 Union File Systems</h4>
+    <h3 className="text-lg font-bold text-purple-600 dark:text-purple-400 mb-3">📚 Union File Systems</h3>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Enable Docker's layered image architecture for efficient storage and fast builds.</p>
   </div>
   
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
-    <h4 className="text-lg font-bold text-orange-600 dark:text-orange-400 mb-3">🐳 Docker Engine</h4>
+    <h3 className="text-lg font-bold text-orange-700 dark:text-orange-400 mb-3">🐳 Docker Engine</h3>
     <p className="text-sm text-gray-600 dark:text-gray-400 m-0">The runtime that manages and orchestrates all containers on your system.</p>
   </div>
 </div>
@@ -254,7 +254,7 @@ Docker leverages several powerful Linux kernel features to create isolated envir
 One of Docker's most powerful features is its **layered file system**. When you build an image, Docker creates it in layers:
 
 <div className="bg-gray-900 dark:bg-gray-950 text-gray-100 p-6 rounded-xl my-6 font-mono text-sm border border-gray-700">
-<pre className="m-0 bg-transparent p-0">
+<pre tabIndex={0} className="m-0 bg-transparent p-0">
 {`┌─────────────────────────────────────┐
 │  Layer 5: Startup Command           │  ← CMD/ENTRYPOINT
 ├─────────────────────────────────────┤
@@ -485,7 +485,7 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
     <div className="bg-white dark:bg-gray-800 rounded-lg p-5 shadow-md">
       <div className="flex items-center gap-3 mb-3">
         <span className="text-3xl">☸️</span>
-        <h4 className="font-bold text-lg text-gray-900 dark:text-gray-100 m-0">Kubernetes</h4>
+        <h3 className="font-bold text-lg text-gray-900 dark:text-gray-100 m-0">Kubernetes</h3>
       </div>
       <div className="text-sm text-gray-600 dark:text-gray-400 m-0">
         The industry-standard platform for automating deployment, scaling, and management of containerized applications.
@@ -495,7 +495,7 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
     <div className="bg-white dark:bg-gray-800 rounded-lg p-5 shadow-md">
       <div className="flex items-center gap-3 mb-3">
         <span className="text-3xl">🐳</span>
-        <h4 className="font-bold text-lg text-gray-900 dark:text-gray-100 m-0">Docker Swarm</h4>
+        <h3 className="font-bold text-lg text-gray-900 dark:text-gray-100 m-0">Docker Swarm</h3>
       </div>
       <div className="text-sm text-gray-600 dark:text-gray-400 m-0">
         Docker's native clustering and orchestration tool for managing multiple Docker hosts.
@@ -510,7 +510,7 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border-l-4 border-yellow-500">
     <div className="flex items-center gap-3 mb-4">
       <span className="text-3xl">☁️</span>
-      <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 m-0">Amazon Web Services (AWS)</h4>
+      <h3 className="text-xl font-bold text-gray-900 dark:text-gray-100 m-0">Amazon Web Services (AWS)</h3>
     </div>
     <div className="grid md:grid-cols-3 gap-3">
       <div className="bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded-lg">
@@ -531,7 +531,7 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border-l-4 border-blue-500">
     <div className="flex items-center gap-3 mb-4">
       <span className="text-3xl">☁️</span>
-      <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 m-0">Google Cloud Platform (GCP)</h4>
+      <h3 className="text-xl font-bold text-gray-900 dark:text-gray-100 m-0">Google Cloud Platform (GCP)</h3>
     </div>
     <div className="grid md:grid-cols-2 gap-3">
       <div className="bg-blue-50 dark:bg-blue-900/20 p-3 rounded-lg">
@@ -548,7 +548,7 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
   <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border-l-4 border-cyan-500">
     <div className="flex items-center gap-3 mb-4">
       <span className="text-3xl">☁️</span>
-      <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 m-0">Microsoft Azure</h4>
+      <h3 className="text-xl font-bold text-gray-900 dark:text-gray-100 m-0">Microsoft Azure</h3>
     </div>
     <div className="grid md:grid-cols-2 gap-3">
       <div className="bg-cyan-50 dark:bg-cyan-900/20 p-3 rounded-lg">
@@ -566,7 +566,7 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
 ### CI/CD Integration
 
 <div className="bg-gradient-to-r from-green-50 to-teal-50 dark:from-green-950/30 dark:to-teal-950/30 rounded-xl p-6 my-8 border-2 border-green-300 dark:border-green-700">
-  <h4 className="text-xl font-bold mb-4 text-gray-900 dark:text-gray-100">🔄 Modern CI/CD Pipelines</h4>
+  <h3 className="text-xl font-bold mb-4 text-gray-900 dark:text-gray-100">🔄 Modern CI/CD Pipelines</h3>
   <p className="text-gray-700 dark:text-gray-300 mb-4">Docker is integral to continuous integration and deployment:</p>
   
   <div className="grid md:grid-cols-2 gap-3">
@@ -610,22 +610,22 @@ Docker provides several layers of security through isolation, but it's important
     
     <div className="space-y-4">
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Process Isolation</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Process Isolation</h3>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Each container runs in its own isolated environment, separated from the host and other containers.</p>
       </div>
       
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Resource Limits</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Resource Limits</h3>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Restrict CPU, memory, and I/O to prevent resource exhaustion attacks.</p>
       </div>
       
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Read-Only File Systems</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Read-Only File Systems</h3>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Configure containers with read-only filesystems to prevent unauthorized modifications.</p>
       </div>
       
       <div>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Minimal Attack Surface</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Minimal Attack Surface</h3>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Using minimal base images like Alpine Linux reduces potential vulnerabilities.</p>
       </div>
     </div>
@@ -636,7 +636,7 @@ Docker provides several layers of security through isolation, but it's important
     
     <div className="space-y-3">
       <div className="flex items-start gap-2">
-        <span className="text-green-600 dark:text-green-400 font-bold">✓</span>
+        <span className="text-green-700 dark:text-green-400 font-bold">✓</span>
         <div>
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100">Use Official Images</p>
           <p className="text-xs text-gray-600 dark:text-gray-400 m-0">Start with trusted images from Docker Hub</p>
@@ -644,7 +644,7 @@ Docker provides several layers of security through isolation, but it's important
       </div>
       
       <div className="flex items-start gap-2">
-        <span className="text-green-600 dark:text-green-400 font-bold">✓</span>
+        <span className="text-green-700 dark:text-green-400 font-bold">✓</span>
         <div>
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100">Keep Images Updated</p>
           <p className="text-xs text-gray-600 dark:text-gray-400 m-0">Regularly update base images and dependencies</p>
@@ -652,7 +652,7 @@ Docker provides several layers of security through isolation, but it's important
       </div>
       
       <div className="flex items-start gap-2">
-        <span className="text-green-600 dark:text-green-400 font-bold">✓</span>
+        <span className="text-green-700 dark:text-green-400 font-bold">✓</span>
         <div>
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100">Scan for Vulnerabilities</p>
           <p className="text-xs text-gray-600 dark:text-gray-400 m-0">Use Docker Scan or Trivy for security checks</p>
@@ -660,7 +660,7 @@ Docker provides several layers of security through isolation, but it's important
       </div>
       
       <div className="flex items-start gap-2">
-        <span className="text-green-600 dark:text-green-400 font-bold">✓</span>
+        <span className="text-green-700 dark:text-green-400 font-bold">✓</span>
         <div>
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100">Run as Non-Root</p>
           <p className="text-xs text-gray-600 dark:text-gray-400 m-0">Avoid running containers as root user</p>
@@ -668,7 +668,7 @@ Docker provides several layers of security through isolation, but it's important
       </div>
       
       <div className="flex items-start gap-2">
-        <span className="text-green-600 dark:text-green-400 font-bold">✓</span>
+        <span className="text-green-700 dark:text-green-400 font-bold">✓</span>
         <div>
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100">Limit Privileges</p>
           <p className="text-xs text-gray-600 dark:text-gray-400 m-0">Use principle of least privilege</p>
@@ -676,7 +676,7 @@ Docker provides several layers of security through isolation, but it's important
       </div>
       
       <div className="flex items-start gap-2">
-        <span className="text-green-600 dark:text-green-400 font-bold">✓</span>
+        <span className="text-green-700 dark:text-green-400 font-bold">✓</span>
         <div>
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100">Use Secrets Management</p>
           <p className="text-xs text-gray-600 dark:text-gray-400 m-0">Never hardcode sensitive data in images</p>
@@ -709,7 +709,7 @@ Docker provides several layers of security through isolation, but it's important
     <div className="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md">
       <div className="flex items-center gap-2 mb-2">
         <span className="text-2xl">✨</span>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Consistency</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Consistency</h3>
       </div>
       <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Your app runs the same everywhere</p>
     </div>
@@ -717,7 +717,7 @@ Docker provides several layers of security through isolation, but it's important
     <div className="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md">
       <div className="flex items-center gap-2 mb-2">
         <span className="text-2xl">⚡</span>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Efficiency</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Efficiency</h3>
       </div>
       <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Lightweight and fast compared to VMs</p>
     </div>
@@ -725,7 +725,7 @@ Docker provides several layers of security through isolation, but it's important
     <div className="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md">
       <div className="flex items-center gap-2 mb-2">
         <span className="text-2xl">🌍</span>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Portability</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Portability</h3>
       </div>
       <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Build once, run anywhere</p>
     </div>
@@ -733,7 +733,7 @@ Docker provides several layers of security through isolation, but it's important
     <div className="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md">
       <div className="flex items-center gap-2 mb-2">
         <span className="text-2xl">📈</span>
-        <h4 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Scalability</h4>
+        <h3 className="font-semibold text-gray-900 dark:text-gray-100 m-0">Scalability</h3>
       </div>
       <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Perfect for microservices and cloud</p>
     </div>
@@ -755,37 +755,37 @@ Docker provides several layers of security through isolation, but it's important
 ### 🚀 Next Steps
 
 <div className="bg-gradient-to-r from-blue-50 to-cyan-50 dark:from-blue-950/30 dark:to-cyan-950/30 rounded-xl p-8 my-8 border-2 border-blue-300 dark:border-blue-700">
-  <h4 className="text-xl font-bold mb-6 text-gray-900 dark:text-gray-100">Ready to dive in? Here's your roadmap:</h4>
+  <h3 className="text-xl font-bold mb-6 text-gray-900 dark:text-gray-100">Ready to dive in? Here's your roadmap:</h3>
   
   <div className="space-y-4">
     <div className="flex items-start gap-4">
-      <div className="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">1</div>
+      <div className="bg-blue-700 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">1</div>
       <div>
-        <h5 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Install Docker</h5>
+        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Install Docker</h4>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Download Docker Desktop for your OS from <a href="https://www.docker.com/" target="_blank" rel="noopener" className="text-blue-600 dark:text-blue-400 hover:underline">docker.com</a></p>
       </div>
     </div>
     
     <div className="flex items-start gap-4">
-      <div className="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">2</div>
+      <div className="bg-green-700 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">2</div>
       <div>
-        <h5 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Follow Tutorials</h5>
+        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Follow Tutorials</h4>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Check out the official <a href="https://docs.docker.com/get-started/" target="_blank" rel="noopener" className="text-blue-600 dark:text-blue-400 hover:underline">Docker documentation</a></p>
       </div>
     </div>
     
     <div className="flex items-start gap-4">
-      <div className="bg-purple-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">3</div>
+      <div className="bg-purple-700 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">3</div>
       <div>
-        <h5 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Practice</h5>
+        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Practice</h4>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Containerize one of your existing projects</p>
       </div>
     </div>
     
     <div className="flex items-start gap-4">
-      <div className="bg-orange-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">4</div>
+      <div className="bg-orange-700 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">4</div>
       <div>
-        <h5 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Experiment</h5>
+        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Experiment</h4>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Try Docker Compose for multi-service applications</p>
       </div>
     </div>
@@ -793,7 +793,7 @@ Docker provides several layers of security through isolation, but it's important
     <div className="flex items-start gap-4">
       <div className="bg-pink-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold flex-shrink-0">5</div>
       <div>
-        <h5 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Learn Orchestration</h5>
+        <h4 className="font-semibold text-gray-900 dark:text-gray-100 mb-1">Learn Orchestration</h4>
         <p className="text-sm text-gray-600 dark:text-gray-400 m-0">Explore Kubernetes once you're comfortable with Docker</p>
       </div>
     </div>

@@ -62,11 +62,15 @@
   }
 
   .button-primary {
-    @apply inline-flex min-h-[2.75rem] items-center justify-center rounded-md bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-accent hover:text-accent-foreground disabled:cursor-not-allowed disabled:opacity-60;
+    @apply inline-flex min-h-[2.75rem] items-center justify-center rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-foreground hover:text-background disabled:cursor-not-allowed disabled:opacity-60;
   }
 
   .button-secondary {
     @apply inline-flex min-h-[2.75rem] items-center justify-center rounded-md border border-border px-5 text-sm font-medium transition-colors hover:border-foreground;
+  }
+
+  .bullets {
+    @apply list-disc pl-5 marker:text-accent;
   }
 
   .field {

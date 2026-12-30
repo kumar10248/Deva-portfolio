@@ -32,17 +32,15 @@ const Screenshot = ({
       alt=""
       sizes={sizes}
       priority={priority}
-      className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.015]"
+      className="h-full w-full object-cover object-left-top transition-transform duration-500 ease-out group-hover:scale-[1.015]"
     />
   </Link>
 );
 
 const Highlights = ({ items = [] }: { items?: string[] }) => (
-  <ul className="space-y-2.5">
+  <ul className="bullets space-y-1.5 leading-snug">
     {items.map((item) => (
-      <li key={item} className="border-l-2 border-accent pl-3.5 leading-snug">
-        {item}
-      </li>
+      <li key={item}>{item}</li>
     ))}
   </ul>
 );
@@ -60,20 +58,18 @@ export const FeaturedProjects = () => {
 
   return (
     <div>
-      <article>
+      <article className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-10">
         <Screenshot
           product={lead}
           priority
-          sizes="(min-width: 1152px) 1088px, 100vw"
-          className="aspect-[4/3] sm:aspect-[2/1]"
+          sizes="(min-width: 1152px) 620px, 100vw"
+          className="aspect-[16/10] lg:col-span-7"
         />
-        <div className="mt-8 grid gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-6">
-            <ProjectMeta product={lead} />
-            <Title product={lead} className="mt-2 text-3xl sm:text-5xl sm:tracking-[-0.03em]" />
-            <p className="mt-4 max-w-lg text-lg leading-relaxed text-muted">{lead.description}</p>
-          </div>
-          <div className="space-y-6 lg:col-span-6">
+        <div className="lg:col-span-5">
+          <ProjectMeta product={lead} />
+          <Title product={lead} className="mt-1.5 text-3xl sm:text-4xl sm:tracking-[-0.03em]" />
+          <p className="mt-3 text-lg leading-relaxed text-muted">{lead.description}</p>
+          <div className="mt-5 space-y-5">
             <Highlights items={lead.highlights} />
             <p className="text-sm text-muted">{lead.stack.join(", ")}</p>
             <ProjectLinks product={lead} showDetails />
@@ -81,28 +77,27 @@ export const FeaturedProjects = () => {
         </div>
       </article>
 
-      {rest.map((product) => (
-        <article
-          key={product.slug}
-          className="mt-14 grid gap-8 border-t border-border pt-14 lg:grid-cols-12 lg:gap-12"
-        >
-          <Screenshot
-            product={product}
-            sizes="(min-width: 1152px) 620px, 100vw"
-            className="self-start lg:col-span-7"
-          />
-          <div className="lg:col-span-5">
+      <div className="mt-10 grid gap-x-8 gap-y-12 border-t border-border pt-10 lg:grid-cols-3">
+        {rest.map((product) => (
+          <article key={product.slug} className="flex flex-col">
+            <Screenshot
+              product={product}
+              sizes="(min-width: 1152px) 341px, (min-width: 1024px) 33vw, 100vw"
+              className="mb-5 aspect-[19/10]"
+            />
             <ProjectMeta product={product} />
-            <Title product={product} className="mt-2 text-2xl sm:text-3xl" />
-            <p className="mt-3 leading-relaxed text-muted">{product.description}</p>
-            <div className="mt-6 space-y-6">
+            <Title product={product} className="mt-1.5 text-2xl" />
+            <p className="mt-2 leading-relaxed text-muted">{product.description}</p>
+            <div className="mb-5 mt-4 space-y-4">
               <Highlights items={product.highlights} />
               <p className="text-sm text-muted">{product.stack.join(", ")}</p>
+            </div>
+            <div className="mt-auto">
               <ProjectLinks product={product} showDetails />
             </div>
-          </div>
-        </article>
-      ))}
+          </article>
+        ))}
+      </div>
     </div>
   );
 };

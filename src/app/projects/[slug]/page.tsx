@@ -47,19 +47,19 @@ export default function ProjectPage({ params }: Props) {
   const [mainImage, ...otherImages] = product.images;
 
   return (
-    <Container className="pb-10 pt-12 sm:pt-16">
+    <Container className="pb-8 pt-10 sm:pt-12">
       <article>
         <header>
           <Link href="/projects" className="text-link text-sm font-medium">
             All projects
           </Link>
-          <h1 className="mt-8 text-4xl font-semibold tracking-[-0.035em] sm:text-7xl">
+          <h1 className="mt-6 text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">
             {product.title}
           </h1>
-          <p className="mt-5 max-w-2xl text-xl leading-relaxed text-muted">
+          <p className="mt-4 max-w-2xl text-lg sm:text-xl leading-relaxed text-muted">
             {product.description}
           </p>
-          <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-3">
+          <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
             <ProjectMeta product={product} />
             <ProjectLinks product={product} />
           </div>
@@ -70,23 +70,39 @@ export default function ProjectPage({ params }: Props) {
           alt={mainImage.alt}
           priority
           sizes="(min-width: 1152px) 1088px, 100vw"
-          className="mb-14 mt-10 h-auto w-full rounded-lg border border-border"
+          className="mt-8 h-auto w-full rounded-lg border border-border"
         />
 
-        <CaseStudy product={product} />
+        {otherImages.length > 0 && (
+          <div
+            className={`mt-6 grid items-start gap-6 ${otherImages.length > 1 ? "md:grid-cols-2" : ""}`}
+          >
+            {otherImages.map((image) => (
+              <figure key={image.src.src}>
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  sizes={
+                    otherImages.length > 1
+                      ? "(min-width: 1152px) 532px, (min-width: 768px) 50vw, 100vw"
+                      : "(min-width: 1152px) 1088px, 100vw"
+                  }
+                  className="h-auto w-full rounded-lg border border-border"
+                />
+                {image.caption && (
+                  <figcaption className="mt-2.5 text-sm text-muted">{image.caption}</figcaption>
+                )}
+              </figure>
+            ))}
+          </div>
+        )}
 
-        {otherImages.map((image) => (
-          <Image
-            key={image.src.src}
-            src={image.src}
-            alt={image.alt}
-            sizes="(min-width: 1152px) 1088px, 100vw"
-            className="mt-4 h-auto w-full rounded-lg border border-border"
-          />
-        ))}
+        <div className="mt-10">
+          <CaseStudy product={product} />
+        </div>
       </article>
 
-      <nav aria-label="Next project" className="mt-14 border-t border-foreground pt-6">
+      <nav aria-label="Next project" className="mt-10 border-t border-foreground pt-6">
         <p className="text-sm text-muted">Next project</p>
         <Link
           href={`/projects/${next.slug}`}
@@ -105,7 +121,7 @@ export default function ProjectPage({ params }: Props) {
           image: `${siteUrl}${product.thumbnail.src}`,
           keywords: product.stack,
           creator: { "@type": "Person", name: profile.name, url: siteUrl },
-          sameAs: [product.offline ? undefined : product.href, product.source].filter(Boolean),
+          sameAs: [product.href, product.source].filter(Boolean),
         }}
       />
     </Container>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Achievements } from "@/components/Achievements";
 import { Blogs } from "@/components/Blogs";
@@ -6,8 +7,9 @@ import { ExperienceTimeline } from "@/components/ExperienceTimeline";
 import { Expertise } from "@/components/Expertise";
 import { FeaturedProjects } from "@/components/FeaturedProjects";
 import { Section } from "@/components/Section";
-import { profile } from "@/constants/profile";
+import { focusAreas, profile } from "@/constants/profile";
 import { primaryLinks } from "@/constants/socials";
+import portrait from "public/about_profile.png";
 import { getAllBlogs } from "../../lib/getAllBlogs";
 
 const selectedArticles = [
@@ -25,31 +27,32 @@ export default async function Home() {
 
   return (
     <>
-      <Container className="pb-10 pt-16 sm:pb-14 sm:pt-28">
-        <h1 className="text-[clamp(2.75rem,10.5vw,8rem)] font-semibold leading-[0.95] tracking-[-0.045em]">
-          {profile.name}
-        </h1>
-        <div className="mt-10 grid gap-8 sm:mt-16 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <p className="text-lg font-medium">{profile.role}</p>
-            <p className="mt-1 text-lg text-muted">{profile.location}</p>
-          </div>
-          <div className="lg:col-span-7">
-            <p className="max-w-2xl text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
-              {profile.summary} Currently I’m building{" "}
-              <Link href="/projects/team-task-manager" className="text-link text-accent">
-                Karyoflow
-              </Link>
-              , a workspace for teams that launched in December 2026.
+      <Container className="pb-6 pt-10 sm:pb-8 sm:pt-16">
+        <div className="flex flex-col gap-6 md:flex-row-reverse md:items-center md:justify-between md:gap-12">
+          <Image
+            src={portrait}
+            alt="Portrait of Kumar Devashish"
+            priority
+            sizes="(min-width: 1024px) 240px, (min-width: 768px) 208px, 96px"
+            className="aspect-square w-24 shrink-0 rounded-lg border border-border object-cover object-[50%_30%] grayscale md:aspect-[4/5] md:w-52 lg:w-60"
+          />
+          <div>
+            <h1 className="text-[clamp(2.25rem,6vw,4rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
+              {profile.name}
+            </h1>
+            <p className="mt-3 text-lg font-medium tracking-tight text-accent sm:text-2xl">
+              {profile.role}
             </p>
-            <div className="mt-9 flex flex-wrap items-center gap-3">
+            <p className="mt-5 max-w-xl text-lg leading-relaxed">{profile.summary}</p>
+            <p className="mt-2 text-muted">{profile.location}</p>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
               <a href="#work" className="button-primary">
                 View my work
               </a>
               <Link href="/resume" className="button-secondary">
                 Résumé
               </Link>
-              <ul className="flex gap-6 sm:ml-4">
+              <ul className="flex gap-6 sm:ml-3">
                 {primaryLinks.map((link) => (
                   <li key={link.href}>
                     <a
@@ -64,6 +67,27 @@ export default async function Home() {
             </div>
           </div>
         </div>
+
+        <dl className="mt-10 grid gap-6 border-t border-foreground pt-6 sm:mt-14 md:grid-cols-3 md:gap-8">
+          {focusAreas.map((area) => (
+            <div key={area.title}>
+              <dt className="font-semibold tracking-tight">{area.title}</dt>
+              <dd className="mt-1.5 leading-relaxed text-muted">{area.body}</dd>
+            </div>
+          ))}
+          <div>
+            <dt className="font-semibold tracking-tight">Currently building</dt>
+            <dd className="mt-1.5 leading-relaxed text-muted">
+              <Link
+                href="/projects/team-task-manager"
+                className="text-link font-medium text-accent"
+              >
+                Karyoflow
+              </Link>
+              , my own SaaS workspace for teams. Launched in December 2026.
+            </dd>
+          </div>
+        </dl>
       </Container>
 
       <ExperienceTimeline />
@@ -96,7 +120,7 @@ export default async function Home() {
 
       <Section id="contact" title="Contact">
         <p className="max-w-xl text-xl leading-relaxed">
-          If you’re hiring for a backend or full stack role, or have a product to build, I’d like to
+          If you’re hiring for a backend or DevOps role, or have a product to build, I’d like to
           hear about it.
         </p>
         <p className="mt-6 break-words text-xl font-semibold tracking-tight sm:text-3xl">

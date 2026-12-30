@@ -33,7 +33,7 @@ export default function OpenGraphImage() {
             fontSize: 36,
           }}
         >
-          <div style={{ display: "flex" }}>{profile.role}</div>
+          <div style={{ display: "flex", color: "#68cda5" }}>{profile.role}</div>
           <div style={{ display: "flex", marginTop: 12, color: "#9ea7ab" }}>
             {profile.location}
           </div>

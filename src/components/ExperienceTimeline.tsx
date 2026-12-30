@@ -7,30 +7,35 @@ export const ExperienceTimeline = () => {
 
   return (
     <Section id="experience" title="Professional experience">
-      <ol className="space-y-12">
+      <ol className="space-y-8">
         {experience.map((item) => {
           const details = [...(item.responsibilities ?? []), ...(item.contributions ?? [])];
           return (
-          <li key={`${item.company}-${item.duration}`}>
-            <p className="text-sm text-muted">{item.duration}</p>
-            <h3 className="mt-1 text-xl font-semibold tracking-tight">{item.designation}</h3>
-            <p className="mt-1">
-              {item.companyUrl ? (
-                <a href={item.companyUrl} className="text-link">
-                  {item.company}
-                </a>
-              ) : (
-                item.company
+            <li
+              key={`${item.company}-${item.duration}`}
+              className="border-t border-border pt-8 first:border-t-0 first:pt-0"
+            >
+              <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h3 className="text-xl font-semibold tracking-tight">{item.designation}</h3>
+                <p className="text-sm text-muted">{item.duration}</p>
+              </div>
+              <p className="mt-0.5 font-medium text-accent">
+                {item.companyUrl ? (
+                  <a href={item.companyUrl} className="text-link">
+                    {item.company}
+                  </a>
+                ) : (
+                  item.company
+                )}
+              </p>
+              {details.length > 0 && (
+                <ul className="bullets mt-3 space-y-1.5 leading-relaxed text-muted">
+                  {details.map((line) => (
+                    <li key={line}>{line}</li>
+                  ))}
+                </ul>
               )}
-            </p>
-            {details.length > 0 && (
-              <ul className="mt-4 list-disc space-y-2 pl-5 text-muted marker:text-border">
-                {details.map((line) => (
-                  <li key={line}>{line}</li>
-                ))}
-              </ul>
-            )}
-          </li>
+            </li>
           );
         })}
       </ol>

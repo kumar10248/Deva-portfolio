@@ -3,7 +3,7 @@ import type { Product } from "@/types/products";
 import { ArchitectureDiagram } from "./ArchitectureDiagram";
 
 const Part = ({ title, children }: { title: string; children: React.ReactNode }) => (
-  <section className="border-t border-border py-10 lg:grid lg:grid-cols-12 lg:gap-8">
+  <section className="border-t border-border py-8 lg:grid lg:grid-cols-12 lg:gap-8">
     <h2 className="text-xl font-semibold tracking-tight lg:col-span-4 lg:text-2xl">{title}</h2>
     <div className="mt-4 lg:col-span-8 lg:mt-0">{children}</div>
   </section>
@@ -46,7 +46,7 @@ export const CaseStudy = ({ product }: { product: Product }) => {
             <Paragraphs items={study.role} />
           </Part>
           {study.architecture && (
-            <section className="border-t border-border py-10">
+            <section className="border-t border-border py-8">
               <h2 className="text-xl font-semibold tracking-tight lg:text-2xl">
                 System architecture
               </h2>
@@ -94,11 +94,9 @@ export const CaseStudy = ({ product }: { product: Product }) => {
           )}
           {study.results && (
             <Part title="Results">
-              <ul className="max-w-2xl space-y-3 text-lg leading-relaxed">
+              <ul className="bullets max-w-2xl space-y-3 text-lg leading-relaxed">
                 {study.results.map((result) => (
-                  <li key={result} className="border-l-2 border-accent pl-4">
-                    {result}
-                  </li>
+                  <li key={result}>{result}</li>
                 ))}
               </ul>
             </Part>

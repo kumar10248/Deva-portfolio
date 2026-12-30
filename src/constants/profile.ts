@@ -9,7 +9,7 @@ export const siteUrl = "https://www.kumardevashish.in";
 
 export const profile = {
   name: "Kumar Devashish",
-  role: "Software Engineer — Backend & Full Stack",
+  role: "Software Engineer — Backend & DevOps",
   location: "Bengaluru, India",
   email: "kumardevashish000@gmail.com",
   github: "https://github.com/kumar10248",
@@ -18,8 +18,20 @@ export const profile = {
   summary:
     "I build backend systems, real-time applications and SaaS products, and I run the infrastructure they are deployed on.",
   metaDescription:
-    "Kumar Devashish is a software engineer in Bengaluru working on backend systems, real-time applications, SaaS and infrastructure. Currently building Karyoflow.",
+    "Kumar Devashish is a software engineer in Bengaluru specialising in backend engineering and DevOps: APIs, real-time systems, Docker deployments and Karyoflow, a SaaS product.",
 } as const;
+
+/** The short summary under the home page introduction. */
+export const focusAreas = [
+  {
+    title: "Backend engineering",
+    body: "REST APIs, real-time features and data models with Node.js, Express.js, Java, MongoDB and PostgreSQL.",
+  },
+  {
+    title: "DevOps",
+    body: "Docker deployments on Linux with self-hosted Coolify, Nginx as a reverse proxy, preview testing and monitoring.",
+  },
+];
 
 /**
  * Professional experience, newest first.
@@ -34,8 +46,7 @@ export const experience: Experience[] = [
     duration: "July 2026 – Present",
     responsibilities: [
       "Deploy and manage applications on a self-hosted Coolify platform.",
-      "Test each release manually on a preview branch before deploying it to production.",
-      "Monitor the applications after release.",
+      "Test each release on a preview branch, deploy it to production, then monitor the running application.",
       "Develop Java backend applications and REST APIs backed by relational databases.",
     ],
   },
@@ -44,27 +55,22 @@ export const experience: Experience[] = [
     company: "The Trusted Prop",
     duration: "April – August 2025",
     responsibilities: [
-      "Developed web applications with Next.js and Node.js.",
+      "Developed web application features with Next.js and Node.js in a cross-functional Agile team.",
       "Built REST APIs and integrated third-party services.",
-      "Delivered new features with a cross-functional Agile team.",
     ],
   },
 ];
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Languages",
-    skills: ["JavaScript", "TypeScript", "Java"],
-  },
-  {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "REST APIs", "Socket.IO"],
-    note: "The API and real-time layer behind Karyoflow and CollabBoard.",
+    skills: ["Node.js", "Express.js", "Java", "REST APIs", "Socket.IO"],
+    note: "The API and real-time layer behind Karyoflow and CollabBoard. Java is part of my current role.",
   },
   {
-    title: "Frontend",
-    skills: ["React", "Next.js"],
-    note: "Used for every product interface on this site.",
+    title: "DevOps",
+    skills: ["Linux", "Docker", "Coolify", "Nginx", "GitHub Actions"],
+    note: "I deploy and manage my applications with self-hosted Coolify, use Nginx as a reverse proxy in front of Docker-based deployments, and run Karyoflow’s tests and builds in GitHub Actions.",
   },
   {
     title: "Databases",
@@ -72,9 +78,9 @@ export const skillGroups: SkillGroup[] = [
     note: "MongoDB is my main database. PostgreSQL is hands-on project experience, including the event history in Self-Healing Infrastructure.",
   },
   {
-    title: "Infrastructure",
-    skills: ["Linux", "Docker", "Nginx", "Coolify"],
-    note: "I deploy and manage my applications with self-hosted Coolify. I use Nginx as a reverse proxy in front of Docker-based deployments.",
+    title: "Frontend",
+    skills: ["TypeScript", "JavaScript", "React", "Next.js"],
+    note: "Used for the product interfaces on this site.",
   },
 ];
 
@@ -82,7 +88,6 @@ export const additionalSkills = [
   "Bash",
   "SQL",
   "AWS (EC2, S3)",
-  "GitHub Actions",
   "Jenkins",
   "Prometheus",
   "Grafana",
