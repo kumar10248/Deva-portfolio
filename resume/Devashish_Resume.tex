@@ -1,0 +1,116 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[a4paper,hmargin=0.55in,vmargin=0.42in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=primary]{hyperref}
+
+\definecolor{primary}{RGB}{11,104,76}
+
+\hypersetup{
+  pdftitle={Kumar Devashish - Resume},
+  pdfauthor={Kumar Devashish}
+}
+
+\titleformat{\section}{\large\bfseries\color{primary}}{}{0em}{}[\color{primary}\titlerule]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+\setlist[itemize]{leftmargin=15pt,topsep=1pt,itemsep=0.5pt,parsep=0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+
+\newcommand{\entry}[3]{\textbf{#1}#2\hfill\textit{#3}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\textbf{KUMAR DEVASHISH}}\\[3pt]
+{\large\color{primary}\textbf{Software Engineer, Backend \& Full Stack}}\\[4pt]
+Bengaluru, India \;|\;
+\href{mailto:kumardevashish000@gmail.com}{kumardevashish000@gmail.com}\\[1pt]
+\href{https://www.kumardevashish.in}{kumardevashish.in} \;|\;
+\href{https://linkedin.com/in/kumar-devashishh}{LinkedIn} \;|\;
+\href{https://github.com/kumar10248}{GitHub} \;|\;
+\href{https://leetcode.com/u/kumar_devashish-000}{LeetCode}
+\end{center}
+
+\section{SUMMARY}
+Software engineer working on backend systems, real-time applications and the infrastructure they run on. Currently a DevOps Engineer at Grozyn and building Karyoflow, a SaaS workspace for teams.
+
+\section{EXPERIENCE}
+
+\entry{DevOps Engineer}{, Grozyn, India}{Jul 2026 -- Present}
+\begin{itemize}
+  \item Deploy and manage applications on a self-hosted Coolify platform.
+  \item Test each release manually on a preview branch before deploying it to production.
+  \item Monitor the applications after release.
+  \item Develop Java backend applications and REST APIs backed by relational databases.
+\end{itemize}
+
+\entry{Full Stack Developer Intern}{, The Trusted Prop, India}{Apr 2025 -- Aug 2025}
+\begin{itemize}
+  \item Developed web applications with Next.js and Node.js.
+  \item Built REST APIs and integrated third-party services.
+  \item Delivered new features with a cross-functional Agile team.
+\end{itemize}
+
+\section{PROJECTS}
+
+\entry{Karyoflow, SaaS workspace for teams}{ \;|\; \href{https://karyoflow.com}{Live}}{Launched Dec 2026}
+\begin{itemize}
+  \item Built and launched my own product for managing projects, tasks, meetings and attendance.
+  \item Deliver task changes, assignments and notifications in real time over Socket.IO.
+  \item Run it in Docker on a VPS, deployed through self-hosted Coolify.
+  \item \textbf{Tech:} React, Node.js, Express.js, MongoDB, Socket.IO, Docker, Coolify
+\end{itemize}
+
+\entry{Self-Healing Infrastructure Platform for Linux}{ \;|\; \href{https://github.com/kumar10248/Self-Healing-Web-Infrastructure}{GitHub}}{Dec 2025 -- Mar 2026}
+\begin{itemize}
+  \item Built an agent and backend that monitor CPU, memory, disk and services, then run rule-based recovery actions.
+  \item Added cooldowns, retry limits and a command allowlist to keep the automation controlled.
+  \item Recorded metrics, alerts and recovery actions in PostgreSQL and showed them on a React dashboard.
+  \item \textbf{Tech:} Linux, Bash, Node.js, Express.js, PostgreSQL, React
+\end{itemize}
+
+\entry{ReviewAI, AI code review platform}{ \;|\; \href{https://github.com/kumar10248/ai_code_reviewer}{GitHub} \;|\; \href{https://reviewai.kumardevashish.in}{Live}}{Feb 2026 -- Apr 2026}
+\begin{itemize}
+  \item Built a review tool that returns line-level comments with severity ratings, a score and a corrected version as a diff.
+  \item Parse and normalise model output before storing it. Added per-user rate limits and expiring share links.
+  \item \textbf{Tech:} Next.js, Node.js, Express.js, MongoDB, Groq API, Monaco Editor
+\end{itemize}
+
+\entry{CloakShare, temporary file and text sharing}{ \;|\; \href{https://github.com/kumar10248/Online-Cloakshare}{GitHub} \;|\; \href{https://cloakshare.kumardevashish.in}{Live}}{Jul 2024 -- Oct 2024}
+\begin{itemize}
+  \item Built anonymous sharing with retrieval codes, automatic deletion and encrypted Google Drive storage.
+  \item \textbf{Tech:} React, Node.js, Express.js, MongoDB, Docker, Google Drive API
+\end{itemize}
+
+\section{PUBLICATION}
+\href{https://ieeexplore.ieee.org/document/11325233}{\textbf{FlashShare: Delivery of Secure and Storage-Free Web Content}} \hfill \textit{IEEE ICCCA 2025}\\
+A. Sharan, K. Singh, \textbf{K. Devashish}, M. Shukla. Related to CloakShare.
+
+\section{TECHNICAL SKILLS}
+\begin{itemize}
+  \item \textbf{Languages:} JavaScript, TypeScript, Java, Bash, SQL
+  \item \textbf{Backend:} Node.js, Express.js, REST APIs, Socket.IO
+  \item \textbf{Frontend:} React, Next.js, HTML, CSS
+  \item \textbf{Databases:} MongoDB, PostgreSQL, MySQL
+  \item \textbf{Infrastructure:} Linux, Docker, Docker Compose, Nginx, Coolify, AWS (EC2, S3), GitHub Actions, Prometheus, Grafana
+\end{itemize}
+
+\section{EDUCATION}
+\textbf{Bachelor of Engineering in Computer Science}, Chandigarh University \hfill 2022 -- 2026 \;|\; CGPA 7.90\\
+\textbf{Intermediate (12th), BSEB}, KST College \hfill 2018 -- 2020 \;|\; 71.20\%\\
+\textbf{Matriculation (10th), BSEB}, Kishan High School \hfill 2018 \;|\; 65.80\%
+
+\section{ACHIEVEMENTS}
+\begin{itemize}
+  \item \textbf{3rd place}, Hack It Out, Technex 2025, IIT-BHU
+  \item \textbf{Rank 4}, Aptitude Wizard 2024, Chandigarh University
+  \item \textbf{Advanced Blockchain Scholarship}, Metacrafters (2023)
+\end{itemize}
+
+\end{document}

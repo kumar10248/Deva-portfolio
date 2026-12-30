@@ -1,39 +1,16 @@
 import type { MDXComponents } from "mdx/types";
+import type { ComponentPropsWithoutRef } from "react";
 
-// This file allows you to provide custom React components
-// to be used in MDX files. You can import and use any
-// React component you want, including components from
-// other libraries.
-
-// This file is required to use MDX in `app` directory.
+// Next.js requires this file for MDX in the `app` directory.
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
-    // Wrap all divs with responsive constraints
-    div: ({ children, className, ...props }: any) => (
-      <div 
-        className={`max-w-full overflow-x-hidden ${className || ''}`}
-        {...props}
-      >
-        {children}
-      </div>
-    ),
-    // Ensure images are responsive
-    img: ({ src, alt, className, ...props }: any) => (
-      <img
-        src={src}
-        alt={alt}
-        className={`max-w-full h-auto ${className || ''}`}
-        {...props}
-      />
-    ),
-    // Ensure pre/code blocks don't overflow
-    pre: ({ children, className, ...props }: any) => (
-      <pre
-        className={`overflow-x-auto max-w-full ${className || ''}`}
-        {...props}
-      >
-        {children}
-      </pre>
+    // The page header owns the only h1, so headings inside a post start at h2.
+    h1: (props: ComponentPropsWithoutRef<"h1">) => <h2 data-post-title="" {...props} />,
+    // Wide code scrolls sideways, so it has to be reachable by keyboard.
+    pre: (props: ComponentPropsWithoutRef<"pre">) => <pre tabIndex={0} {...props} />,
+    img: ({ alt = "", ...props }: ComponentPropsWithoutRef<"img">) => (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img alt={alt} loading="lazy" {...props} />
     ),
     ...components,
   };

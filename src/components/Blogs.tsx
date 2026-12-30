@@ -1,92 +1,38 @@
-"use client";
-import { Blog } from "@/types/blog";
-import Image from "next/image";
-import React, { useState } from "react";
-import { Heading } from "./Heading";
-import { Paragraph } from "./Paragraph";
-import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
+import { plainTitle } from "@/lib/metadata";
+import type { Blog } from "@/types/blog";
+import { formatDate } from "../../lib/formatDate";
 
-export const Blogs = ({ blogs }: { blogs: Blog[] }) => {
-  const [hovered, setHovered] = useState<string | null>(null);
-  return (
-    <div className="max-w-5xl mx-auto my-6 md:my-10 px-4 sm:px-6 lg:px-0">
-      {blogs.map((blog, index) => (
-        <motion.div
-          key={blog.slug}
-          initial={{
-            opacity: 0,
-            x: -50,
-          }}
-          animate={{
-            opacity: 1,
-            x: 0,
-          }}
-          transition={{ duration: 0.2, delay: index * 0.1 }}
-        >
+export const Blogs = ({
+  blogs,
+  headingLevel: Heading = "h2",
+}: {
+  blogs: Blog[];
+  headingLevel?: "h2" | "h3";
+}) => (
+  <ul>
+    {blogs.map((blog) => (
+      <li
+        key={blog.slug}
+        className="group relative border-t border-border py-6 first:border-t-0 first:pt-0"
+      >
+        <Heading className="text-xl font-semibold leading-snug tracking-tight">
           <Link
-            key={`blog-${blog.title}`}
             href={`/blog/${blog.slug}`}
-            className="relative my-6 md:my-10 block"
-            onMouseEnter={() => setHovered(blog.slug)}
-            onMouseLeave={() => setHovered(null)}
+            className="transition-colors after:absolute after:inset-0 group-hover:text-accent"
           >
-            <AnimatePresence mode="wait">
-              {hovered === blog.slug && (
-                <motion.div
-                  initial={{
-                    opacity: 0,
-                    scaleX: 0.95,
-                    scaleY: 0.95,
-                  }}
-                  animate={{
-                    opacity: 1,
-                    scaleX: 1.05,
-                    scaleY: 1.2,
-                  }}
-                  exit={{
-                    opacity: 0,
-
-                    scaleX: 0.95,
-                    scaleY: 0.95,
-                  }}
-                  className="absolute z-0 pointer-events-none bg-gray-50 dark:bg-gray-800/50 inset-0 h-full w-full rounded-md "
-                />
-              )}
-            </AnimatePresence>
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 relative z-20">
-              <div className="w-full md:w-auto">
-                <Image
-                  src={blog.image}
-                  alt="thumbnail"
-                  height="200"
-                  width="200"
-                  objectFit="cover"
-                  className="rounded-md object-cover h-48 md:h-40 w-full md:w-60"
-                />
-              </div>
-              <div className="flex flex-col col-span-1 md:col-span-3">
-                <Heading className="text-xl md:text-lg lg:text-xl">
-                  {blog.title}
-                </Heading>
-                <Paragraph className="text-sm md:text-sm lg:text-base mt-2 line-clamp-2 md:line-clamp-3">
-                  {blog.description}
-                </Paragraph>
-                <div className="flex space-x-2 flex-wrap gap-y-2 mt-4">
-                  {blog.tags?.map((tag, index) => (
-                    <span
-                      key={`tag-${blog.slug}-${index}`}
-                      className="text-xs px-2 py-1 text-secondary dark:text-gray-300 border border-neutral-200 dark:border-gray-700 bg-white dark:bg-gray-800 rounded-md"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
+            {plainTitle(blog.title)}
           </Link>
-        </motion.div>
-      ))}
-    </div>
-  );
-};
+        </Heading>
+        <p className="mt-2 line-clamp-2 max-w-2xl leading-relaxed text-muted">
+          {blog.description}
+        </p>
+        <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted">
+          <time dateTime={blog.date}>{formatDate(blog.date)}</time>
+          <span>{blog.readingTime} min read</span>
+          {blog.tags?.[0] && <span>{blog.tags[0]}</span>}
+        </p>
+      </li>
+    ))}
+  </ul>
+);

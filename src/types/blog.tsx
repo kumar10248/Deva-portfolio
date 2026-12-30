@@ -1,10 +1,19 @@
-export type Blog = {
+import type { ComponentType } from "react";
+
+export type BlogMeta = {
   title: string;
   description: string;
   date: string;
-  slug: string;
   image: string;
   tags?: string[];
-  // rest
-  [key: string]: any;
+};
+
+export type Blog = BlogMeta & {
+  slug: string;
+  /** Estimated minutes. */
+  readingTime: number;
+};
+
+export type BlogWithComponent = Blog & {
+  component: ComponentType<{ slug?: string; readingTime?: number }>;
 };

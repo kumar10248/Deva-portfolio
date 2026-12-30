@@ -14,9 +14,9 @@ export const meta = {
 export default (props) => <BlogLayout meta={meta} {...props} />;
 
 <div className="bg-gradient-to-r from-blue-50 to-cyan-50 dark:from-blue-950/30 dark:to-cyan-950/30 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
-  <p className="text-lg leading-relaxed">
+  <div className="text-lg leading-relaxed">
     In today's fast-paced software development world, developers face a constant challenge: ensuring their applications run smoothly across different environments. Whether it's your local machine, a colleague's setup, testing servers, or production in the cloud, consistency is key.
-  </p>
+  </div>
 </div>
 
 Traditional deployment methods often lead to the infamous **"it works on my machine"** problem. This is where **Docker and containerization** come to the rescue, revolutionizing how we build, ship, and run applications.
@@ -30,13 +30,13 @@ Let's dive into what makes Docker an essential tool for modern development and D
 ## 🐳 What Is Docker?
 
 <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 mb-8 border border-gray-200 dark:border-gray-700">
-  <p className="text-lg font-medium mb-4">
+  <div className="text-lg font-medium mb-4">
     Docker is an open-source platform that enables developers to package applications into **containers**—standardized, executable components that combine application source code with all the dependencies needed to run that code in any environment.
-  </p>
+  </div>
   <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-4">
-    <p className="text-base italic">
+    <div className="text-base italic">
       💡 <strong>Think of Docker as a shipping container for your software.</strong> Just like physical shipping containers revolutionized global trade by providing a standard way to transport goods, Docker containers provide a standard way to package and deploy software.
-    </p>
+    </div>
   </div>
 </div>
 
@@ -214,9 +214,9 @@ docker run nginx:latest
 </CodeWindow>
 
 <div className="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-500 p-4 my-4 rounded-r-lg">
-  <p className="text-sm m-0">
+  <div className="text-sm m-0">
     <strong>In this example:</strong> <code className="text-pink-600 dark:text-pink-400">nginx:latest</code> is the <strong>image</strong> (the template). When you run it, Docker creates a <strong>container</strong> (a running instance).
-  </p>
+  </div>
 </div>
 
 ---
@@ -271,9 +271,9 @@ One of Docker's most powerful features is its **layered file system**. When you 
 
 <div className="bg-green-50 dark:bg-green-900/20 border-l-4 border-green-500 p-5 rounded-r-lg my-6">
   <p className="font-semibold text-green-900 dark:text-green-300 mb-2">⚡ Why This Matters:</p>
-  <p className="text-gray-700 dark:text-gray-300 text-sm m-0">
+  <div className="text-gray-700 dark:text-gray-300 text-sm m-0">
     If you update your code, <strong>only Layer 4 changes</strong>. Docker reuses all the other layers from cache, making builds lightning-fast and saving massive amounts of disk space!
-  </p>
+  </div>
 </div>
 
 ---
@@ -338,9 +338,9 @@ docker run -d -p 3000:3000 myapp:1.0
 
 <div className="bg-gradient-to-r from-yellow-50 via-orange-50 to-red-50 dark:from-yellow-900/20 dark:via-orange-900/20 dark:to-red-900/20 rounded-xl p-6 my-8 border-2 border-yellow-400 dark:border-yellow-600">
   <p className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">🎉 Congratulations!</p>
-  <p className="text-gray-700 dark:text-gray-300 m-0">
+  <div className="text-gray-700 dark:text-gray-300 m-0">
     Your Node.js app is now running in a container, completely isolated and portable. You can ship this image to any environment and it will run <strong>exactly the same way</strong>!
-  </p>
+  </div>
 </div>
 
 ---
@@ -359,12 +359,12 @@ Docker has become an essential tool in modern software development. Here's why:
       </h3>
     </div>
     <div className="p-6">
-      <p className="text-gray-700 dark:text-gray-300 mb-3">
+      <div className="text-gray-700 dark:text-gray-300 mb-3">
         Say goodbye to <strong>"It works on my machine"</strong> forever. Docker ensures your application runs identically in development, testing, and production.
-      </p>
-      <p className="text-sm text-gray-600 dark:text-gray-400 m-0 italic">
+      </div>
+      <div className="text-sm text-gray-600 dark:text-gray-400 m-0 italic">
         No more environment-related bugs or configuration mismatches!
-      </p>
+      </div>
     </div>
   </div>
 
@@ -375,9 +375,9 @@ Docker has become an essential tool in modern software development. Here's why:
       </h3>
     </div>
     <div className="p-6">
-      <p className="text-gray-700 dark:text-gray-300 mb-3">
+      <div className="text-gray-700 dark:text-gray-300 mb-3">
         Build your image once and run it anywhere:
-      </p>
+      </div>
       <div className="grid grid-cols-2 gap-2">
         <span className="text-sm bg-gray-100 dark:bg-gray-700 px-3 py-2 rounded">💻 Windows, macOS, Linux</span>
         <span className="text-sm bg-gray-100 dark:bg-gray-700 px-3 py-2 rounded">☁️ AWS, Azure, GCP</span>
@@ -394,13 +394,13 @@ Docker has become an essential tool in modern software development. Here's why:
       </h3>
     </div>
     <div className="p-6">
-      <p className="text-gray-700 dark:text-gray-300 mb-3">
+      <div className="text-gray-700 dark:text-gray-300 mb-3">
         Containers start in <strong>milliseconds</strong>, compared to minutes for traditional virtual machines.
-      </p>
+      </div>
       <div className="bg-purple-50 dark:bg-purple-900/20 rounded-lg p-4">
-        <p className="text-sm text-gray-600 dark:text-gray-400 m-0">
+        <div className="text-sm text-gray-600 dark:text-gray-400 m-0">
           <strong>Perfect for:</strong> Quick development iteration • Fast scaling • Efficient CI/CD pipelines
-        </p>
+        </div>
       </div>
     </div>
   </div>
@@ -412,9 +412,9 @@ Docker has become an essential tool in modern software development. Here's why:
       </h3>
     </div>
     <div className="p-6">
-      <p className="text-gray-700 dark:text-gray-300 mb-3">
+      <div className="text-gray-700 dark:text-gray-300 mb-3">
         Unlike VMs that each need their own OS, containers share the host's kernel:
-      </p>
+      </div>
       <ul className="space-y-2 text-gray-700 dark:text-gray-300">
         <li>✓ Minimal memory footprint</li>
         <li>✓ Lower CPU overhead</li>
@@ -430,15 +430,15 @@ Docker has become an essential tool in modern software development. Here's why:
       </h3>
     </div>
     <div className="p-6">
-      <p className="text-gray-700 dark:text-gray-300 mb-3">
+      <div className="text-gray-700 dark:text-gray-300 mb-3">
         Deployment becomes as simple as:
-      </p>
+      </div>
       <div className="bg-gray-900 dark:bg-gray-950 text-gray-100 p-4 rounded-lg font-mono text-sm">
         docker run your-app:latest
       </div>
-      <p className="text-sm text-gray-600 dark:text-gray-400 mt-3 m-0 italic">
+      <div className="text-sm text-gray-600 dark:text-gray-400 mt-3 m-0 italic">
         No complicated installation scripts, no dependency conflicts, no manual configuration.
-      </p>
+      </div>
     </div>
   </div>
 
@@ -449,9 +449,9 @@ Docker has become an essential tool in modern software development. Here's why:
       </h3>
     </div>
     <div className="p-6">
-      <p className="text-gray-700 dark:text-gray-300 mb-3">
+      <div className="text-gray-700 dark:text-gray-300 mb-3">
         Modern applications are built as multiple small services. Docker makes this practical:
-      </p>
+      </div>
       <div className="grid md:grid-cols-2 gap-3">
         <div className="bg-teal-50 dark:bg-teal-900/20 p-3 rounded-lg">
           <p className="text-sm font-medium text-gray-900 dark:text-gray-100 m-0">🔧 Different tech stacks</p>
@@ -487,9 +487,9 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
         <span className="text-3xl">☸️</span>
         <h4 className="font-bold text-lg text-gray-900 dark:text-gray-100 m-0">Kubernetes</h4>
       </div>
-      <p className="text-sm text-gray-600 dark:text-gray-400 m-0">
+      <div className="text-sm text-gray-600 dark:text-gray-400 m-0">
         The industry-standard platform for automating deployment, scaling, and management of containerized applications.
-      </p>
+      </div>
     </div>
     
     <div className="bg-white dark:bg-gray-800 rounded-lg p-5 shadow-md">
@@ -497,9 +497,9 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
         <span className="text-3xl">🐳</span>
         <h4 className="font-bold text-lg text-gray-900 dark:text-gray-100 m-0">Docker Swarm</h4>
       </div>
-      <p className="text-sm text-gray-600 dark:text-gray-400 m-0">
+      <div className="text-sm text-gray-600 dark:text-gray-400 m-0">
         Docker's native clustering and orchestration tool for managing multiple Docker hosts.
-      </p>
+      </div>
     </div>
   </div>
 </div>
@@ -591,9 +591,9 @@ Docker has become the foundation of modern cloud infrastructure and DevOps pract
 
 <div className="bg-red-50 dark:bg-red-900/20 border-l-4 border-red-500 p-5 rounded-r-lg my-6">
   <p className="font-bold text-red-900 dark:text-red-300 text-lg mb-2">⚠️ Essential Skill</p>
-  <p className="text-gray-700 dark:text-gray-300 m-0">
+  <div className="text-gray-700 dark:text-gray-300 m-0">
     Understanding Docker is no longer optional—it's <strong>essential for cloud-native development</strong> and DevOps roles.
-  </p>
+  </div>
 </div>
 
 ---
@@ -687,9 +687,9 @@ Docker provides several layers of security through isolation, but it's important
 </div>
 
 <div className="bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-500 p-5 rounded-r-lg my-6">
-  <p className="text-gray-700 dark:text-gray-300 m-0">
+  <div className="text-gray-700 dark:text-gray-300 m-0">
     <strong>⚠️ Important:</strong> While containers provide isolation, they're not a complete security solution. Always follow security best practices and keep your containers updated.
-  </p>
+  </div>
 </div>
 
 ---
@@ -699,9 +699,9 @@ Docker provides several layers of security through isolation, but it's important
 ## 🎓 Conclusion
 
 <div className="bg-gradient-to-br from-purple-50 via-pink-50 to-red-50 dark:from-purple-950/30 dark:via-pink-950/30 dark:to-red-950/30 rounded-2xl p-8 my-8 border-2 border-purple-300 dark:border-purple-700">
-  <p className="text-xl text-gray-800 dark:text-gray-200 mb-6 leading-relaxed">
+  <div className="text-xl text-gray-800 dark:text-gray-200 mb-6 leading-relaxed">
     Docker has fundamentally transformed how we develop, ship, and run software. By packaging applications into portable, self-contained units, Docker eliminates the age-old problem of environment inconsistencies and makes deployment predictable and reliable.
-  </p>
+  </div>
 
   <h3 className="text-2xl font-bold mb-6 text-gray-900 dark:text-gray-100">🎯 Key Takeaways</h3>
   
@@ -743,13 +743,13 @@ Docker provides several layers of security through isolation, but it's important
 ### Getting Started
 
 <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 my-8 border border-gray-200 dark:border-gray-700">
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Whether you're building microservices, deploying to the cloud, setting up CI/CD pipelines, or simply want a cleaner local development environment, Docker is an indispensable tool in the modern developer's toolkit.
-  </p>
+  </div>
   
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     The learning curve is gentle, and the benefits are immediate. Start small—containerize a simple application, experiment with Docker Compose for multi-container setups, and gradually explore orchestration with Kubernetes.
-  </p>
+  </div>
 </div>
 
 ### 🚀 Next Steps

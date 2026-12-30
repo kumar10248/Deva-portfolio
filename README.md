@@ -20,7 +20,6 @@ A personal portfolio website built with Next.js, React, and Tailwind CSS.
 - [React](https://reactjs.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [MDX](https://mdxjs.com/)
-- [Framer Motion](https://www.framer.com/motion/)
 
 ## Getting Started
 
@@ -36,8 +35,12 @@ npm install
 
 3. Create a .env.local file with required environment variables:
 ```bash
-cp .env.local.example .env.local
+NEXT_PUBLIC_EMAILJS_SERVICE_ID=
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=
+NEXT_PUBLIC_EMAILJS_USER_ID=
 ```
+
+The contact form shows an error with a direct email link when these are missing.
 
 4. Run the development server:
 ```bash
@@ -48,6 +51,9 @@ npm run dev
 
 ## Project Structure
 
+- src/constants/profile.ts - Personal details, experience, skills and achievements
+- src/constants/products.tsx - Projects
+- src/constants/caseStudies.ts - Project case studies
 - src - Application source code
 - public - Static assets
 - fonts - Custom fonts
