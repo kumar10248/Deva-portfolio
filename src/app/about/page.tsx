@@ -1,34 +1,83 @@
-import { Container } from "@/components/Container";
-import { Heading } from "@/components/Heading";
-import { Highlight } from "@/components/Highlight";
-import { Paragraph } from "@/components/Paragraph";
-import { Products } from "@/components/Products";
-import { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+import { Container } from "@/components/Container";
+import { PageHeader } from "@/components/PageHeader";
+import { Section } from "@/components/Section";
+import { education } from "@/constants/profile";
+import { pageMetadata } from "@/lib/metadata";
+import portrait from "public/about_profile.png";
 
-import { motion } from "framer-motion";
-import About from "@/components/About";
-
-export const metadata: Metadata = {
-  title: "About | Kumar Devashish",
+export const metadata = pageMetadata({
+  title: "About",
   description:
-    "Kumar Devashish is a technology enthusiast, developer, and entrepreneur with a passion for solving complex problems through software and blockchain innovation",
-};
+    "Kumar Devashish is a software engineer in Bengaluru focused on backend engineering, DevOps and real-time systems.",
+  path: "/about",
+});
 
 export default function AboutPage() {
-  const images = [
-    "https://images.unsplash.com/photo-1692544350322-ac70cfd63614?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw1fHx8ZW58MHx8fHx8&auto=format&fit=crop&w=800&q=60",
-    "https://images.unsplash.com/photo-1692374227159-2d3592f274c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw4fHx8ZW58MHx8fHx8&auto=format&fit=crop&w=800&q=60",
-    "https://images.unsplash.com/photo-1692005561659-cdba32d1e4a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxOHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=60",
-    "https://images.unsplash.com/photo-1692445381633-7999ebc03730?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwzM3x8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=60",
-  ];
   return (
-    <Container>
-      <h1 className="font-bold text-5xl">Kumar Devashish</h1>
-      <br />
-      <span className="text-4xl">💬</span>
-      <Heading className="font-black">About Me</Heading>
-      <About />
-    </Container>
+    <>
+      <PageHeader
+        title="About"
+        intro="I’m a software engineer in Bengaluru. I like owning a product from its data model to the server it runs on."
+      />
+      <Container className="pb-8">
+        <div className="grid gap-10 border-t border-foreground pt-8 lg:grid-cols-12">
+          <Image
+            src={portrait}
+            alt="Portrait of Kumar Devashish"
+            priority
+            sizes="(min-width: 1024px) 350px, 240px"
+            className="h-auto w-60 self-start rounded-lg border border-border grayscale lg:col-span-4 lg:w-full"
+          />
+          <div className="max-w-2xl space-y-6 text-lg leading-relaxed lg:col-span-8">
+            <p>
+              I work across backend engineering and DevOps: APIs, data models and real-time features,
+              then the deployments, servers and monitoring behind them. I build the interfaces for my
+              products too, usually with React and Next.js.
+            </p>
+            <p>
+              My current focus is{" "}
+              <Link href="/projects/team-task-manager" className="text-link">
+                Karyoflow
+              </Link>
+              , a SaaS workspace for projects, tasks, meetings and attendance. I launched it in
+              December 2026. It runs in Docker on a VPS that I manage, and I deploy it with
+              self-hosted Coolify.
+            </p>
+            <p>
+              Running my own servers is also why I’m interested in reliability.{" "}
+              <Link href="/projects/self-healing-infrastructure" className="text-link">
+                Self-Healing Infrastructure
+              </Link>{" "}
+              explores how much of the first response to a failure can be automated safely, and
+              where a person should take over.
+            </p>
+            <p>
+              I started with Java and JavaScript, then spent time on Linux and security, including
+              capture-the-flag challenges. I still write about{" "}
+              <Link href="/blog" className="text-link">
+                what I learn
+              </Link>
+              , mostly on Linux, containers and security.
+            </p>
+            <div className="flex flex-wrap gap-3 pt-3">
+              <Link href="/resume" className="button-primary">
+                View résumé
+              </Link>
+              <Link href="/contact" className="button-secondary">
+                Contact me
+              </Link>
+            </div>
+          </div>
+        </div>
+      </Container>
+      <Section id="education" title="Education">
+        <p className="text-lg font-medium tracking-tight">{education[0].degree}</p>
+        <p className="mt-1 text-muted">
+          {education[0].institution}, {education[0].period}
+        </p>
+      </Section>
+    </>
   );
 }

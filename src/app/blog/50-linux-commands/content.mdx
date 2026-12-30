@@ -46,9 +46,9 @@ A comprehensive cheat-sheet organized by category for beginners, developers, Dev
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">List Directory Contents</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display files and directories in the current location.
-  </p>
+  </div>
   <CodeWindow title="ls command">
 ```bash
 ls
@@ -62,9 +62,9 @@ ls -lh          # human-readable sizes
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Change Directory</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Navigate between directories in your filesystem.
-  </p>
+  </div>
   <CodeWindow title="cd command">
 ```bash
 cd /home/user   # absolute path
@@ -79,9 +79,9 @@ cd ~            # go to home
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Print Working Directory</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Show your current directory path.
-  </p>
+  </div>
   <CodeWindow title="pwd command">
 ```bash
 pwd
@@ -93,9 +93,9 @@ pwd
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Create Directory</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Create new folders in your filesystem.
-  </p>
+  </div>
   <CodeWindow title="mkdir command">
 ```bash
 mkdir project
@@ -108,9 +108,9 @@ mkdir -p project/src/components
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Remove Empty Directory</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Delete an empty directory.
-  </p>
+  </div>
   <CodeWindow title="rmdir command">
 ```bash
 rmdir empty_folder
@@ -138,9 +138,9 @@ rm -rf folder_name
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Copy Files/Directories</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Copy files or directories to another location.
-  </p>
+  </div>
   <CodeWindow title="cp command">
 ```bash
 cp source.txt destination.txt
@@ -153,9 +153,9 @@ cp -r src/ backup/
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Move/Rename Files</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Move files or rename them.
-  </p>
+  </div>
   <CodeWindow title="mv command">
 ```bash
 mv old.txt new.txt
@@ -168,9 +168,9 @@ mv file.txt /home/user/docs/
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Create Empty File</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Create a new empty file or update timestamp.
-  </p>
+  </div>
   <CodeWindow title="touch command">
 ```bash
 touch notes.txt
@@ -183,9 +183,9 @@ touch file1.txt file2.txt
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">View File Contents</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display the contents of a file.
-  </p>
+  </div>
   <CodeWindow title="cat command">
 ```bash
 cat file.txt
@@ -202,9 +202,9 @@ cat file1.txt file2.txt
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Simple Text Editor</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     User-friendly terminal text editor.
-  </p>
+  </div>
   <CodeWindow title="nano command">
 ```bash
 nano file.txt
@@ -216,9 +216,9 @@ nano file.txt
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Advanced Text Editor</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Powerful terminal text editor.
-  </p>
+  </div>
   <CodeWindow title="vim command">
 ```bash
 vim file.txt
@@ -234,9 +234,9 @@ vim file.txt
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Search for Files</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Search for files and directories by name.
-  </p>
+  </div>
   <CodeWindow title="find command">
 ```bash
 find /home -name "file.txt"
@@ -249,9 +249,9 @@ find . -type f -name "*.js"
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Search Inside Files</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Search for text patterns inside files.
-  </p>
+  </div>
   <CodeWindow title="grep command">
 ```bash
 grep "keyword" file.txt
@@ -265,9 +265,9 @@ grep -i "case insensitive" file.txt
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Print Text</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display text or write to files.
-  </p>
+  </div>
   <CodeWindow title="echo command">
 ```bash
 echo "Hello, World!"
@@ -284,9 +284,9 @@ echo $PATH
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Archive Files</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Create or extract archive files.
-  </p>
+  </div>
   <CodeWindow title="tar command">
 ```bash
 tar -czf archive.tar.gz folder/
@@ -299,9 +299,9 @@ tar -xzf archive.tar.gz
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Zip Compression</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Compress and decompress .zip files.
-  </p>
+  </div>
   <CodeWindow title="zip command">
 ```bash
 zip -r archive.zip folder/
@@ -318,9 +318,9 @@ unzip archive.zip
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Download Files</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Download files from the internet.
-  </p>
+  </div>
   <CodeWindow title="wget command">
 ```bash
 wget https://example.com/file.zip
@@ -332,9 +332,9 @@ wget https://example.com/file.zip
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Transfer Data</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Transfer data from servers.
-  </p>
+  </div>
   <CodeWindow title="curl command">
 ```bash
 curl https://api.example.com
@@ -347,9 +347,9 @@ curl -O https://example.com/file.zip
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Test Connectivity</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Check network connection to a host.
-  </p>
+  </div>
   <CodeWindow title="ping command">
 ```bash
 ping google.com
@@ -362,9 +362,9 @@ ping -c 4 google.com
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Secure Shell</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Connect to remote servers securely.
-  </p>
+  </div>
   <CodeWindow title="ssh command">
 ```bash
 ssh user@server.com
@@ -377,9 +377,9 @@ ssh -p 2222 user@server.com
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Secure Copy</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Copy files between systems over SSH.
-  </p>
+  </div>
   <CodeWindow title="scp command">
 ```bash
 scp file.txt user@server:/home/user/
@@ -392,9 +392,9 @@ scp -r folder/ user@server:/backup/
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Network Configuration</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     View network interfaces.
-  </p>
+  </div>
   <CodeWindow title="ip command">
 ```bash
 ip addr
@@ -407,9 +407,9 @@ ifconfig
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Show System Name</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display system hostname.
-  </p>
+  </div>
   <CodeWindow title="hostname command">
 ```bash
 hostname
@@ -426,9 +426,9 @@ hostname -I
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Change Permissions</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Modify file permissions.
-  </p>
+  </div>
   <CodeWindow title="chmod command">
 ```bash
 chmod +x script.sh
@@ -442,9 +442,9 @@ chmod -R 644 folder/
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Change Ownership</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Change file owner and group.
-  </p>
+  </div>
   <CodeWindow title="chown command">
 ```bash
 sudo chown user:group file.txt
@@ -457,9 +457,9 @@ sudo chown -R user:group folder/
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Execute as Superuser</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Run commands with admin privileges.
-  </p>
+  </div>
   <CodeWindow title="sudo command">
 ```bash
 sudo command
@@ -476,9 +476,9 @@ sudo -i
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">List Processes</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display running processes.
-  </p>
+  </div>
   <CodeWindow title="ps command">
 ```bash
 ps aux
@@ -491,9 +491,9 @@ ps aux | grep nginx
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Process Monitor</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Real-time process viewer.
-  </p>
+  </div>
   <CodeWindow title="top command">
 ```bash
 top
@@ -505,9 +505,9 @@ top
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Enhanced Process Viewer</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Interactive process monitor.
-  </p>
+  </div>
   <CodeWindow title="htop command">
 ```bash
 htop
@@ -519,9 +519,9 @@ htop
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Terminate Process</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Stop a running process.
-  </p>
+  </div>
   <CodeWindow title="kill command">
 ```bash
 kill PID
@@ -539,9 +539,9 @@ killall process_name
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Disk Space Usage</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Show filesystem disk space.
-  </p>
+  </div>
   <CodeWindow title="df command">
 ```bash
 df -h
@@ -554,9 +554,9 @@ df -h /home
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Directory Size</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Estimate file space usage.
-  </p>
+  </div>
   <CodeWindow title="du command">
 ```bash
 du -sh folder/
@@ -569,9 +569,9 @@ du -h --max-depth=1
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Mount Filesystem</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Attach filesystem.
-  </p>
+  </div>
   <CodeWindow title="mount command">
 ```bash
 sudo mount /dev/sdb1 /mnt
@@ -584,9 +584,9 @@ mount
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Unmount Filesystem</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Detach mounted filesystem.
-  </p>
+  </div>
   <CodeWindow title="umount command">
 ```bash
 sudo umount /mnt
@@ -602,9 +602,9 @@ sudo umount /mnt
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Update Package List</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Refresh available packages (Debian/Ubuntu).
-  </p>
+  </div>
   <CodeWindow title="apt update">
 ```bash
 sudo apt update
@@ -616,9 +616,9 @@ sudo apt update
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Install Packages</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Install software (Debian/Ubuntu).
-  </p>
+  </div>
   <CodeWindow title="apt install">
 ```bash
 sudo apt install nginx
@@ -631,9 +631,9 @@ sudo apt install -y package
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Install Packages (RHEL)</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Install packages (CentOS/RHEL).
-  </p>
+  </div>
   <CodeWindow title="yum install">
 ```bash
 sudo yum install git
@@ -645,9 +645,9 @@ sudo yum install git
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Debian Package Manager</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Install .deb files.
-  </p>
+  </div>
   <CodeWindow title="dpkg">
 ```bash
 sudo dpkg -i package.deb
@@ -664,9 +664,9 @@ dpkg -l
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">System Control</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Manage system services.
-  </p>
+  </div>
   <CodeWindow title="systemctl">
 ```bash
 sudo systemctl status nginx
@@ -681,9 +681,9 @@ sudo systemctl enable nginx
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Service Manager (Legacy)</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Manage services (older systems).
-  </p>
+  </div>
   <CodeWindow title="service">
 ```bash
 sudo service ssh start
@@ -695,9 +695,9 @@ sudo service ssh start
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">System Information</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display system info.
-  </p>
+  </div>
   <CodeWindow title="uname">
 ```bash
 uname -a
@@ -710,9 +710,9 @@ uname -r
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Restart System</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Restart the computer.
-  </p>
+  </div>
   <CodeWindow title="reboot">
 ```bash
 sudo reboot
@@ -724,9 +724,9 @@ sudo reboot
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Power Off System</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Shut down safely.
-  </p>
+  </div>
   <CodeWindow title="shutdown">
 ```bash
 sudo shutdown now
@@ -743,9 +743,9 @@ sudo shutdown +10
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Show Environment Variables</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display environment variables.
-  </p>
+  </div>
   <CodeWindow title="env">
 ```bash
 env
@@ -758,9 +758,9 @@ env | grep PATH
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Set Environment Variable</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Create environment variables.
-  </p>
+  </div>
   <CodeWindow title="export">
 ```bash
 export PORT=3000
@@ -773,9 +773,9 @@ export PATH=$PATH:/new/path
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Command History</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Show previous commands.
-  </p>
+  </div>
   <CodeWindow title="history">
 ```bash
 history
@@ -788,9 +788,9 @@ history 20
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Clear Terminal</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Clear screen.
-  </p>
+  </div>
   <CodeWindow title="clear">
 ```bash
 clear
@@ -802,9 +802,9 @@ clear
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Current User</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Display current username.
-  </p>
+  </div>
   <CodeWindow title="whoami">
 ```bash
 whoami
@@ -816,9 +816,9 @@ whoami
 
 <div className="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-200 dark:border-gray-700 my-6">
   <h4 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Manual Pages</h4>
-  <p className="text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-gray-700 dark:text-gray-300 mb-4">
     Access command documentation.
-  </p>
+  </div>
   <CodeWindow title="man">
 ```bash
 man ls
@@ -833,10 +833,10 @@ man grep
 
 <div className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-xl p-8 my-8">
   <h3 className="text-2xl font-bold mb-4">Master the Command Line! 🚀</h3>
-  <p className="text-lg mb-4">
+  <div className="text-lg mb-4">
     These 50 Linux commands form the foundation of system administration, development workflows, and DevOps operations.
-  </p>
-  <p className="text-base opacity-90">
+  </div>
+  <div className="text-base opacity-90">
     Practice regularly and use the man command to learn more about each tool!
-  </p>
+  </div>
 </div>

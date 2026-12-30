@@ -50,30 +50,30 @@ He noticed that if he was to split the numbers into two groups (1 to 50 and 51 t
   <div className="space-y-2 bg-gradient-to-r from-green-50 to-emerald-50 dark:from-green-950/30 dark:to-emerald-950/30 p-6 rounded-lg">
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">1 + 100</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">2 + 99</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">3 + 98</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-center text-2xl text-gray-500 dark:text-gray-400">
       ⋮
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">48 + 53</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">49 + 52</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
     <div className="flex items-center justify-between text-lg font-mono">
       <span className="text-gray-700 dark:text-gray-300">50 + 51</span>
-      <span className="text-green-600 dark:text-green-400 font-bold">= 101</span>
+      <span className="text-green-700 dark:text-green-400 font-bold">= 101</span>
     </div>
   </div>
 </div>
@@ -87,12 +87,12 @@ He realized that each pair adds up to **101**, and there are exactly **50 pairs*
 <div className="bg-gradient-to-r from-orange-50 to-red-50 dark:from-orange-950/30 dark:to-red-950/30 rounded-xl p-8 my-8 border-2 border-orange-300 dark:border-orange-700">
   <h3 className="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">The Calculation</h3>
   <div className="text-center">
-    <p className="text-3xl font-mono font-bold text-gray-800 dark:text-gray-200 mb-2">
+    <div className="text-3xl font-mono font-bold text-gray-800 dark:text-gray-200 mb-2">
       50 × 101 = 5050
-    </p>
-    <p className="text-lg text-gray-600 dark:text-gray-400">
-      50 pairs × 101 per pair = <span className="text-orange-600 dark:text-orange-400 font-bold">5050</span>
-    </p>
+    </div>
+    <div className="text-lg text-gray-600 dark:text-gray-400">
+      50 pairs × 101 per pair = <span className="text-orange-700 dark:text-orange-400 font-bold">5050</span>
+    </div>
   </div>
 </div>
 
@@ -109,13 +109,13 @@ He realized that each pair adds up to **101**, and there are exactly **50 pairs*
     </div>
   </div>
   
-  <p className="text-lg text-gray-700 dark:text-gray-300 mb-4">
+  <div className="text-lg text-gray-700 dark:text-gray-300 mb-4">
     The student who discovered this elegant solution was none other than <strong>Carl Friedrich Gauss</strong>, who would go on to become one of the greatest mathematicians in history.
-  </p>
+  </div>
   
-  <p className="text-gray-600 dark:text-gray-400">
+  <div className="text-gray-600 dark:text-gray-400">
     This incident, which occurred when Gauss was just 7-10 years old, demonstrated his extraordinary mathematical intuition and pattern recognition abilities that would define his legendary career.
-  </p>
+  </div>
 </div>
 
 ---
@@ -128,9 +128,9 @@ Thanks to Gauss, we now have a general formula for finding the sum of the first 
   <h3 className="text-xl font-bold mb-6 text-center text-gray-900 dark:text-gray-100">Gauss's Sum Formula</h3>
   
   <div className="bg-gradient-to-r from-purple-100 to-pink-100 dark:from-purple-900/30 dark:to-pink-900/30 rounded-lg p-8 mb-6">
-    <p className="text-4xl font-bold text-center text-purple-900 dark:text-purple-300 font-mono">
+    <div className="text-4xl font-bold text-center text-purple-900 dark:text-purple-300 font-mono">
       S = n(n + 1) / 2
-    </p>
+    </div>
   </div>
   
   <div className="space-y-4">
@@ -150,7 +150,7 @@ Let's verify with some examples:
 
 <div className="grid md:grid-cols-2 gap-6 my-8">
   <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 border-2 border-blue-300 dark:border-blue-700">
-    <h4 className="text-lg font-bold text-blue-900 dark:text-blue-300 mb-3">Example 1: Sum of 1 to 100</h4>
+    <h3 className="text-lg font-bold text-blue-900 dark:text-blue-300 mb-3">Example 1: Sum of 1 to 100</h3>
     <CodeWindow title="Calculation">
 ```
 S = n(n + 1) / 2
@@ -163,7 +163,7 @@ S = 5050 ✓
   </div>
   
   <div className="bg-green-50 dark:bg-green-900/20 rounded-lg p-6 border-2 border-green-300 dark:border-green-700">
-    <h4 className="text-lg font-bold text-green-900 dark:text-green-300 mb-3">Example 2: Sum of 1 to 10</h4>
+    <h3 className="text-lg font-bold text-green-900 dark:text-green-300 mb-3">Example 2: Sum of 1 to 10</h3>
     <CodeWindow title="Calculation">
 ```
 S = n(n + 1) / 2
@@ -177,7 +177,7 @@ S = 55 ✓
 </div>
 
 <div className="bg-purple-50 dark:bg-purple-900/20 rounded-lg p-6 border-2 border-purple-300 dark:border-purple-700 my-8">
-  <h4 className="text-lg font-bold text-purple-900 dark:text-purple-300 mb-3">Example 3: Sum of 1 to 1000</h4>
+  <h3 className="text-lg font-bold text-purple-900 dark:text-purple-300 mb-3">Example 3: Sum of 1 to 1000</h3>
   <CodeWindow title="Calculation">
 ```
 S = n(n + 1) / 2
@@ -198,10 +198,10 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">💡</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Pattern Recognition</h4>
-        <p className="text-gray-700 dark:text-gray-300">
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Pattern Recognition</h3>
+        <div className="text-gray-700 dark:text-gray-300">
           Instead of brute force computation, Gauss recognized a hidden pattern that simplified the problem dramatically.
-        </p>
+        </div>
       </div>
     </div>
   </div>
@@ -210,10 +210,10 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">⚡</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Efficiency</h4>
-        <p className="text-gray-700 dark:text-gray-300">
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Efficiency</h3>
+        <div className="text-gray-700 dark:text-gray-300">
           What would take 100 addition operations now takes just 2 multiplications and 1 division.
-        </p>
+        </div>
       </div>
     </div>
   </div>
@@ -222,10 +222,10 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">🎓</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Timeless Lesson</h4>
-        <p className="text-gray-700 dark:text-gray-300">
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Timeless Lesson</h3>
+        <div className="text-gray-700 dark:text-gray-300">
           This teaches us to look for elegant solutions rather than accepting tedious approaches.
-        </p>
+        </div>
       </div>
     </div>
   </div>
@@ -234,10 +234,10 @@ S = 500500 ✓
     <div className="flex items-start gap-4">
       <span className="text-3xl">🔬</span>
       <div>
-        <h4 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Foundation for Higher Math</h4>
-        <p className="text-gray-700 dark:text-gray-300">
+        <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Foundation for Higher Math</h3>
+        <div className="text-gray-700 dark:text-gray-300">
           This principle forms the basis for arithmetic sequences, series, and more advanced mathematical concepts.
-        </p>
+        </div>
       </div>
     </div>
   </div>
@@ -248,22 +248,22 @@ S = 500500 ✓
 ## Conclusion
 
 <div className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white rounded-2xl p-8 my-8 shadow-2xl">
-  <p className="text-xl mb-4 leading-relaxed">
+  <div className="text-xl mb-4 leading-relaxed">
     What appeared to be busy work became a legendary moment in mathematical history. Young Gauss's insight transformed a tedious calculation into an elegant formula that we still use today.
-  </p>
+  </div>
   
-  <p className="text-lg italic">
+  <div className="text-lg italic">
     "Mathematics is the queen of sciences" — Carl Friedrich Gauss
-  </p>
+  </div>
   
-  <p className="text-base mt-6 opacity-90">
+  <div className="text-base mt-6 opacity-90">
     This story reminds us that the greatest discoveries often come from questioning the obvious and searching for patterns where others see only repetition.
-  </p>
+  </div>
 </div>
 
 <div className="bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-500 p-6 rounded-r-lg my-8">
   <p className="text-gray-700 dark:text-gray-300 font-semibold mb-2">✨ The Takeaway</p>
-  <p className="text-gray-600 dark:text-gray-400">
+  <div className="text-gray-600 dark:text-gray-400">
     Next time you face a seemingly tedious problem, remember young Gauss. There might be an elegant pattern hiding in plain sight, waiting for you to discover it.
-  </p>
+  </div>
 </div>
