@@ -103,9 +103,9 @@ export const achievements: Achievement[] = [
     href: "https://ieeexplore.ieee.org/document/11325233",
   },
   {
-    result: "3rd place",
+    result: "4th place",
     title: "Hack It Out, Technex 2025",
-    organisation: "IIT-BHU",
+    organisation: "Team hackathon, IIT-BHU",
   },
   {
     result: "Rank 4",
@@ -113,9 +113,9 @@ export const achievements: Achievement[] = [
     organisation: "Chandigarh University",
   },
   {
-    result: "Scholarship",
-    title: "Advanced Blockchain Scholarship",
-    organisation: "Metacrafters",
+    result: "Elite, 86%",
+    title: "Foundation of Cloud IoT Edge ML",
+    organisation: "NPTEL certification, IIT Kanpur, 2025",
   },
 ];
 
